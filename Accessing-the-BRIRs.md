@@ -8,7 +8,7 @@ The BRIR file names follow the naming convention below.
 
 Field  | Range | Description
 ------------- | ------------- | -------------
-Room_ID  | From R01 to R30 | Room ID number sorted by date added to the dataset. Refer to the [Room Information page](https://github.com/ShanonPearce/ASH-Listening-Set/wiki/Room-Information) for room names and room IDs.
+Room_ID  | From R01 to R30 | Room ID number sorted by date added to the dataset. Refer to the [Room Summary page](https://github.com/ShanonPearce/ASH-Listening-Set/wiki/Room-Summary) for room names and room IDs.
 Position_ID  | From P1 to P3 | The ID number of each set of source and listener positions. Some rooms include multiple positional configurations. Refer to the [Measurement Setups page](https://github.com/ShanonPearce/ASH-Listening-Set/wiki/Measurement-Setups) for more information.
 Elevation | E0 | Elevation angle between source and listener in degrees. 0 corresponds to a point at the same level as the listener.
 Azimuth | From A-179 to A180 | Azimuth angle between the source and listener in degrees. Refer to the coordinate system below.
