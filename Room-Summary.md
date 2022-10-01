@@ -23,7 +23,7 @@ R18 | Small Room I | N/A | Small-sized virtual room | N/A | No | 0.397
 R19 | TV Studio | TU Ilmenau | TV Studio | 19.50 x 11.50 x 5.50  | Yes| 0.421
 R20 | Small Room A | N/A | Small-sized virtual room | N/A | No | 0.368
 R21 | Small Room B | N/A | Small-sized virtual room | N/A | No | 0.376
-R22 | Small Room G | N/A | Small-sized virtual room | N/A | No | 0.353
+R22 | Small Room H | N/A | Small-sized virtual room | N/A | No | 0.353
 R23 | Small Room C | N/A | Small-sized virtual room | N/A | No | 0.370
 R24 | Small Room D | N/A | Small-sized virtual room | N/A | No | 0.332
 R25 | Small Room E | N/A | Small-sized virtual room | N/A | No | 0.368
