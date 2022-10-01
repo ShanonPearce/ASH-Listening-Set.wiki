@@ -8,7 +8,7 @@ One key application of BRIRs is the synthesis of spatial audio over headphones. 
 
 ### Audio Spatialisation for Headphones - BRIRs
 
-This dataset includes a set of BRIRs that were derived from a range of publicly available [datasets](https://github.com/ShanonPearce/ASH-Listening-Set/wiki/Datasets). The BRIRs were measured using dummy heads and Head and Torso Simulators (HATS) in a variety of reverberant rooms, each containing unique acoustical properties. A comprehensive set of [rooms](https://github.com/ShanonPearce/ASH-Listening-Set/wiki/Room-Information) has been compiled including control rooms, listening rooms, offices, and studios, among other types of rooms. For each room, a set of BRIRs are provided for a range of source directions around the head on the horizontal plane. Additionally, equalisation has been applied to the BRIRs in an effort to improve the plausibility of the binaural simulations on headphones.
+This dataset includes a set of BRIRs that were derived from a range of publicly available [datasets](https://github.com/ShanonPearce/ASH-Listening-Set/wiki/Datasets). The BRIRs were measured using dummy heads and Head and Torso Simulators (HATS) in a variety of reverberant rooms, each containing unique acoustical properties. A comprehensive set of [rooms](https://github.com/ShanonPearce/ASH-Listening-Set/wiki/Room-Summary) has been compiled including control rooms, listening rooms, offices, and studios, among other types of rooms. For each room, a set of BRIRs are provided for a range of source directions around the head on the horizontal plane. Additionally, equalisation has been applied to the BRIRs in an effort to improve the plausibility of the binaural simulations on headphones.
 
 
 
