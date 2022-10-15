@@ -31,4 +31,4 @@ R26 | Studio | N/A | Small-sized virtual studio | N/A | No | 0.408
 R27 | Lecture Room | N/A | Virtual lecture room | N/A | No | 0.458
 R28 | Small Room F | N/A | Small-sized virtual room | N/A | No | 0.433
 R29 | Small Room G | N/A | Small-sized virtual room | N/A | No | 0.428
-R30 | Laboratory | N/A | Small-sized virtual laboratory| N/A | No | 0.384
+R30 | Laboratory | N/A | Virtual laboratory| N/A | No | 0.384
