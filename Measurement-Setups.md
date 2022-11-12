@@ -30,6 +30,6 @@ R24 | Small Room D | B&K HATS Type 4100 | 3.00 | ±180° | 0° | 1
 R25 | Small Room E | Neumann KU100 | 3.00 | ±180° | 0° | 1
 R26 | Studio E | Neumann KU100 | 3.82 | ±180° | 0° | 1
 R27 | Lecture Room B | Neumann KU100 | 3.99 | ±180° | 0° | 1
-R28 | Small Room F | Neumann KU100 | 3.55 | ±180° | 0° | 1
+R28 | Small Room F | FABIAN HATS | 3.55 | ±180° | 0° | 1
 R29 | Small Room G | FABIAN HATS (P1), Neumann KU100 (P2) | 3.25 | ±180° | 0° | 2
 R30 | Laboratory | Neumann KU100 | 3.49 | ±180° | 0° | 1
