@@ -5,7 +5,7 @@ This impulse response dataset can be used with Equalizer APO, an Audio Processin
 1. Download [Equalizer APO](http://sourceforge.net/projects/equalizerapo). 
 2. Follow the Equalizer APO [installation tutorial](https://sourceforge.net/p/equalizerapo/wiki/Documentation/#installation-tutorial).
 3. Download the latest release of the [ASH Listening Set](https://github.com/ShanonPearce/ASH-Listening-Set/releases/latest) and extract the `ASH-Listening-Set` folder to the location of your choice. Alternatively, clone the GitHub repository to your computer.
-4. Set your sound device's default format to 44100Hz under the properties of your playback device. In Windows 10 this setting can be found in `Settings -> System -> Sound -> Sound control panel`.
+4. Set your sound device's default format to 44100Hz under the properties of your playback device. In Windows 10 the playback device settings can be found in `Settings -> System -> Sound -> Sound control panel`.
 
   
 
@@ -17,14 +17,25 @@ This impulse response dataset can be used with Equalizer APO, an Audio Processin
 3. A compatibility filter will also be required if you are using in-ear headphones with the BRIRs. Add a new convolution command, then navigate to the `Compatibility_Filters` folder and select the 'Compatibility_In-Ear_Headphones' WAV file. A compatibility filter is not required for circumaural (over-ear) or on-ear headphones. 
 4. Alternatively for steps 2 and 3, include a HpCF convolution template and modify it by selecting the desired HpCF WAV file. 
 ### Binaural Room Simulation
-5. Add a new `Include` control to your `config.txt` file, then navigate to the `E-APO_Configs` folder and select a BRIR convolution configuration file for binaural room simulation. A set of BRIR convolution configuration files have been included in the dataset for each room and for a range of common speaker configurations.
+5. Add a new `Include` control to your `config.txt` file, then navigate to the `E-APO_Configs` folder and select a BRIR convolution configuration file for binaural room simulation. A set of BRIR convolution configuration files have been included in the dataset for each [room](https://github.com/ShanonPearce/ASH-Listening-Set/wiki/Room-Summary) and for a range of common speaker configurations.
 
 
-![Example config.txt in the configuration editor](https://github.com/ShanonPearce/ASH-Listening-Set/blob/main/Wiki-Images/E-APO%20Example.PNG)
-Example config.txt in the configuration editor
+![Sample config.txt in the configuration editor](https://github.com/ShanonPearce/ASH-Listening-Set/blob/main/Wiki-Images/E-APO%20Sample.PNG)
+Sample config.txt in the configuration editor
+
+## HeSuVi Configuration
+
+The BRIRs in this dataset can also be used with [HeSuVi](https://sourceforge.net/projects/hesuvi/), a headphone surround virtualization tool for Equalizer APO. The BRIRs located in the `HeSuVi_BRIRs` folder have been generated in the format HeSuVi can read. The below steps can be followed as an alternative to using the provided BRIR convolution configuration files.
+1. If using HeSuVi for the first time, follow the installation and usage steps outlined in the [HeSuVi Wiki](https://sourceforge.net/p/hesuvi/wiki/Help/)
+1. Navigate to the `ASH-Listening-Set\HeSuVi_BRIRs` folder and copy the `hrir` folder into the HeSuVi installation folder (usually located at: C:\Program Files\EqualizerAPO\config\HeSuVi).
+2. Open HeSuVi and the rooms will be listed under the `Common HRIRs` section as per the screenshot below.
+3. If using one of the equaliser presets included in HeSuVi, it is recommended to also use the provided `Room_Target_Inverse.wav` filter as the room target curve applied to the BRIRs may result in excessive low frequency boost when paired with other headphone EQ methods. Add a new `convolution` command to your `config.txt` file, then navigate to the `Additional_Filters` folder and select the `Room_Target_Inverse.wav` filter.
+
+![Selecting BRIRs in HeSuVi](https://github.com/ShanonPearce/ASH-Listening-Set/blob/main/Wiki-Images/HeSuVI%20Sample.png)
+
 
 ## Troubleshooting
-* The BRIRs and HpCFs have been sampled at 44100Hz so the sample rate of the playback device must be set to 44100Hz. The sample rate of the device must match the sample rate of the filter.
+* The BRIRs and HpCFs have been sampled at 44100Hz so the sample rate of the playback device must be set to 44100Hz. The sample rate of the device must match the sample rate of the filter. The HeSuVi BRIRs support both 44100Hz and 48000Hz sampling rates.
 
 * If your audio device does not support a 7.1 surround channel configuration, a virtual audio device such as [VB-Audio Virtual Cable](https://www.vb-audio.com/Cable/index.htm) or [Voicemeeter](https://www.vb-audio.com/Voicemeeter/index.htm) can be used for audio processing in place of your regular audio playback device. Equalizer APO can be installed on the virtual audio device which can be configured for 7.1 audio, and the output of the virtual audio device can be sent to your regular audio playback device.
 
