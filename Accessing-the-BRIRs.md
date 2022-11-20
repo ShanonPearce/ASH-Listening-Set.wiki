@@ -21,6 +21,12 @@ The azimuth angles between the source and the listener’s head follow the coord
 
 
 ### Format
-The BRIRs are provided as 2 channel WAV files with a sampling rate of 44100Hz and a bit depth of 24 bits per sample.
+The BRIRs in the `BRIRs` folder are provided as 2 channel WAV files with a sampling rate of 44100Hz and a bit depth of 24 bits per sample. 
 
+## HeSuVi BRIRs
 
+The `HeSuVi_BRIRs` folder contains a set of BRIRs in the format [HeSuVi](https://sourceforge.net/projects/hesuvi/) can read. Refer to the [Equalizer APO Configuration](https://github.com/ShanonPearce/ASH-Listening-Set/wiki/Equalizer-APO-Configuration#hesuvi-configuration) page for usage steps.
+
+The BRIRs in the `HeSuVi_BRIRs\hrir` folder are provided as 14 channel WAV files with a sampling rate of 48000Hz and a bit depth of 24 bits per sample. 
+
+The BRIRs in the `HeSuVi_BRIRs\hrir\44` folder are provided as 14 channel WAV files with a sampling rate of 44100Hz and a bit depth of 24 bits per sample.
