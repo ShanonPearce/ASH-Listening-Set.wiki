@@ -27,9 +27,9 @@ Sample config.txt in the configuration editor
 
 The BRIRs in this dataset can also be used with [HeSuVi](https://sourceforge.net/projects/hesuvi/), a headphone surround virtualization tool for Equalizer APO. The BRIRs located in the `HeSuVi_BRIRs` folder are provided in the format HeSuVi can read. The below steps can be followed as an alternative to using the provided BRIR convolution configuration files.
 1. If using HeSuVi for the first time, follow the installation and usage steps outlined in the [HeSuVi Wiki](https://sourceforge.net/p/hesuvi/wiki/Help/)
-1. Navigate to the `ASH-Listening-Set\HeSuVi_BRIRs` folder and copy the `hrir` folder into the HeSuVi installation folder (usually located at: C:\Program Files\EqualizerAPO\config\HeSuVi).
+1. Navigate to the `HeSuVi_BRIRs` folder within the dataset and copy the `hrir` folder into the HeSuVi installation folder (usually located at: C:\Program Files\EqualizerAPO\config\HeSuVi).
 2. Open HeSuVi and the rooms will be listed under the `Common HRIRs` section as per the screenshot below.
-3. If using one of the equaliser presets included in HeSuVi, it is recommended to also use the provided `Room_Target_Inverse.wav` filter as the room target curve applied to the BRIRs may result in excessive low frequency boost when paired with other headphone EQ methods. Add a new `convolution` command to your `config.txt` file, then navigate to the `Additional_Filters` folder and select the `Room_Target_Inverse.wav` filter.
+3. If using one of the equaliser presets included in HeSuVi, it is recommended to also use the provided `Room_Target_Inverse` filter as the room target curve applied to the BRIRs may result in excessive low frequency boost when paired with other headphone EQ methods. Add a new `convolution` command to your `config.txt` file, then navigate to the `Additional_Filters` folder and select the `Room_Target_Inverse.wav` filter.
 
 ![Selecting BRIRs in HeSuVi](https://github.com/ShanonPearce/ASH-Listening-Set/blob/main/Wiki-Images/HeSuVI%20Sample.png)
 
