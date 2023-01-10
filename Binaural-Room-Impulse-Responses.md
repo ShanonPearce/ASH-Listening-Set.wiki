@@ -8,11 +8,11 @@ One key application of BRIRs is the synthesis of spatial audio over headphones. 
 
 ## Audio Spatialisation for Headphones
 
-This dataset includes a set of BRIRs that were derived from a range of publicly available binaural [datasets](https://github.com/ShanonPearce/ASH-Listening-Set/wiki/Datasets). The BRIRs were measured using dummy heads and Head and Torso Simulators (HATS) in a variety of reverberant rooms, each containing unique acoustical properties. A comprehensive set of [rooms](https://github.com/ShanonPearce/ASH-Listening-Set/wiki/Room-Summary) has been compiled including control rooms, listening rooms, offices, and studios, among other types of rooms. For each room, a set of BRIRs have been provided for a range of source directions around the head on the horizontal plane. The binaural responses have also been enhanced in an effort to improve the quality of the binaural simulations on headphones.
+This dataset includes a set of BRIRs that were derived from a range of publicly available binaural [datasets](https://github.com/ShanonPearce/ASH-Listening-Set/wiki/Datasets). The BRIRs were measured using dummy heads and Head and Torso Simulators (HATS) in a variety of reverberant rooms, each containing unique acoustical properties. A comprehensive set of [rooms](https://github.com/ShanonPearce/ASH-Listening-Set/wiki/Room-Summary) have been compiled including control rooms, listening rooms, offices, and studios, among other types of rooms. For each room, a set of BRIRs have been provided for a range of source directions around the head on the horizontal plane. Improvements have been made to the frequency responses of the BRIRs in an effort to improve the quality of the binaural simulations on headphones.
 
 
 
-### Response Improvements
+### Binaural Room Response Improvements
 A key feature of this dataset is the improved frequency responses of the BRIRs. The BRIRs have been equalised with compensation filters to compensate for undesired spectral colouration in the binaural signal transmission chain and to improve the externalisation and localisation of sounds within the acoustic environments reconstructed by the BRIRs. The main sources of colouration in the binaural signal chain include the loudspeakers, microphones, dummy heads, and low frequency room acoustics during binaural measurement, and the listener's headphones and ears during binaural reproduction. Each of these sources of colouration were taken into consideration during equalisation. Limitations of the measurement equipment and quality of the acoustic spaces measured were also taken into consideration for further enhancements, as indicated in the process below. 
 
 #### Frequency Response Compensation
