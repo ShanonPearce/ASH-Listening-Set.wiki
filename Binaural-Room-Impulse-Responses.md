@@ -30,7 +30,7 @@ One key feature of this dataset is the improved frequency responses of the BRIRs
 
 In addition to the improved BRIRs, Headphone Correction Filters (HpCFs) are provided for a wide range of headphones. The filters can be used to equalise the listener’s headphones to the diffuse-field target response. Refer to the [HpCF page](https://github.com/ShanonPearce/ASH-Listening-Set/wiki/Headphone-Correction-Filters) for more information.
 
-### References
+## References
 [1] F. Melchior, D. Marston, C. Pike, D. Satongar and Y. Lam, “The Salford BBC Spatially-sampled Binaural Room Impulse Response dataset“. University of Salford, 26 Feb 2014.
 
 [2] G. Vairetti, N. Kaplanis, E. De Sena, S. H. Jensen, S. Bech, M. Moonen, and T. van Waterschoot, “The subwoofer room impulse response database (SUBRIR),” KU Leuven, Tech. Rep., 2016.
