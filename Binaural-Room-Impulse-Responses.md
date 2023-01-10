@@ -8,28 +8,27 @@ One key application of BRIRs is the synthesis of spatial audio over headphones. 
 
 ### Audio Spatialisation for Headphones - BRIRs
 
-This dataset includes a set of BRIRs that were derived from a range of publicly available [datasets](https://github.com/ShanonPearce/ASH-Listening-Set/wiki/Datasets). The BRIRs were measured using dummy heads and Head and Torso Simulators (HATS) in a variety of reverberant rooms, each containing unique acoustical properties. A comprehensive set of [rooms](https://github.com/ShanonPearce/ASH-Listening-Set/wiki/Room-Summary) has been compiled including control rooms, listening rooms, offices, and studios, among other types of rooms. For each room, a set of BRIRs are provided for a range of source directions around the head on the horizontal plane. Additionally, equalisation has been applied to the BRIRs in an effort to improve the plausibility of the binaural simulations on headphones.
+This dataset includes a set of BRIRs that were derived from a range of publicly available binaural [datasets](https://github.com/ShanonPearce/ASH-Listening-Set/wiki/Datasets). The BRIRs were measured using dummy heads and Head and Torso Simulators (HATS) in a variety of reverberant rooms, each containing unique acoustical properties. A comprehensive set of [rooms](https://github.com/ShanonPearce/ASH-Listening-Set/wiki/Room-Summary) has been compiled including control rooms, listening rooms, offices, and studios, among other types of rooms. For each room, a set of BRIRs have been provided for a range of source directions around the head on the horizontal plane. The responses of the rooms have been enhanced in an effort to improve the plausibility of the binaural simulations on headphones, as described below.
 
 
 
-### Frequency Response Compensation and Enhancement
-One of the main features of this dataset is the improved frequency responses of the BRIRs. The BRIRs have been equalised with compensation filters to compensate for undesired spectral colouration in the binaural signal transmission chain and to improve the externalisation and localisation of sounds within the acoustic environments reconstructed by the BRIRs. The main sources of colouration in the binaural signal chain include the loudspeakers, microphones, dummy heads, and low frequency room acoustics during binaural measurement, and the listener's headphones and ears during binaural reproduction. Each of these sources of colouration were taken into consideration during equalisation. Limitations of the measurement equipment and quality of the acoustic spaces measured were also taken into consideration for further enhancements, as indicated in the steps below. 
+### Response Improvements
+One key feature of this dataset is the improvements made to the frequency responses and acoustics of the BRIRs. The BRIRs have been equalised with compensation filters to compensate for undesired spectral colouration in the binaural signal transmission chain and to improve the externalisation and localisation of sounds within the acoustic environments reconstructed by the BRIRs. The main sources of colouration in the binaural signal chain include the loudspeakers, microphones, dummy heads, and low frequency room acoustics during binaural measurement, and the listener's headphones and ears during binaural reproduction. Each of these sources of colouration were taken into consideration during equalisation. Limitations of the measurement equipment and quality of the acoustic spaces measured were also taken into consideration for further enhancements, as indicated in the steps followed below. 
 
-1. Spectral colouration introduced by the loudspeakers, microphones, and dummy heads during binaural measurement were compensated. The dummy heads were equalised to a flat diffuse-field frequency response to provide compatibility with diffuse-field equalised headphones. 
+#### Frequency Response Compensation
+* Spectral colouration introduced by the loudspeakers, microphones, and dummy heads during binaural measurement were compensated. The dummy heads were equalised to a flat diffuse-field frequency response to provide compatibility with diffuse-field equalised headphones. 
 
-2. Spectral colouration introduced by the pinna during binaural reproduction on headphones was compensated. The types of headphones used for binaural reproduction were taken into consideration to ensure compatibility with different headphone types. Circumaural (over-ear), supra-aural (on-ear), and in-ear headphones were all considered. As circumaural and supra-aural headphones were expected to be used more frequently for binaural reproduction, the BRIRs were equalised for circumaural and supra-aural headphones. A Separate filter is required to provide compatibility with in-ear headphones due to differences in pinna interaction. The filter can be found in the `Compatibility_Filters` folder.
+* Spectral colouration introduced by the pinna during binaural reproduction on headphones was compensated. The types of headphones used for binaural reproduction were taken into consideration to ensure compatibility with different headphone types. Circumaural (over-ear), supra-aural (on-ear), and in-ear headphones were all considered. As circumaural and supra-aural headphones were expected to be used more frequently for binaural reproduction, the BRIRs were equalised for circumaural and supra-aural headphones. A Separate compensation filter is required to provide compatibility with in-ear headphones due to differences in pinna interaction. The required filter can be found in the `Compatibility_Filters` folder.
+* Room correction was applied to compensate for frequency response problems caused by the room's acoustics. The rooms were equalised to a smooth room target curve resulting in a downward slope of approximately 8dB from 20Hz-20kHz. 
+#### Low Frequency Extension
+* Due to the limited frequency ranges of the source BRIRs, subwoofer room impulse responses (RIRs) from the SUBRIR database [2] were combined with sets of BRIRs to create generalised low frequency BRIRs which were integrated back into the BRIRs to extend the frequency ranges and allow for high quality reproduction of low frequencies within the rooms. 
 
-3. Due to the limited frequency ranges of the source BRIRs, subwoofer room impulse responses (RIRs) from the SUBRIR database [2] were combined with sets of BRIRs to create generalised low frequency BRIRs which were integrated back into the BRIRs to extend the frequency ranges and allow for high quality reproduction of low frequencies within the rooms. 
-
-4. Room correction was applied to compensate for poor room acoustics. The rooms were equalised to a smooth room target curve resulting in a downward slope of approximately 8dB from 20Hz-20kHz. In some rooms containing excessive reverberation, reverberation times have also been reduced through windowing and filtering methods in an effort to improve the acoustics of the rooms. Frequencies containing strong group delays have also been compensated through equalisation. 
-
-
-
-
-
+#### Reverberation Reduction
+* In some rooms containing excessive reverberation, reverberation times were reduced through windowing and filtering methods in an effort to improve the acoustics of the rooms.  
 
 
-In addition to the compensated BRIRs, Headphone Correction Filters (HpCFs) are provided for a wide range of headphones. The filters can be used to equalise the listener’s headphones to the diffuse-field target response. Refer to the [HpCF page](https://github.com/ShanonPearce/ASH-Listening-Set/wiki/Headphone-Correction-Filters) for more information.
+
+In addition to the improved BRIRs, Headphone Correction Filters (HpCFs) are provided for a wide range of headphones. The filters can be used to equalise the listener’s headphones to the diffuse-field target response. Refer to the [HpCF page](https://github.com/ShanonPearce/ASH-Listening-Set/wiki/Headphone-Correction-Filters) for more information.
 
 ### References
 [1] F. Melchior, D. Marston, C. Pike, D. Satongar and Y. Lam, “The Salford BBC Spatially-sampled Binaural Room Impulse Response dataset“. University of Salford, 26 Feb 2014.
