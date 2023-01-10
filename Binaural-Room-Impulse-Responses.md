@@ -6,9 +6,9 @@ Figure 1: BRIR measurements taken at the University of Salford’s ITU-R BS.1116
 
 One key application of BRIRs is the synthesis of spatial audio over headphones. Convolution of an audio signal with a BRIR converts the audio to that which would be heard by the listener if it had been played at the source location. This process can be repeated for all channels in the audio signal and their respective source locations in the room to create spatial surround sound on headphones.
 
-### Audio Spatialisation for Headphones - BRIRs
-
-This dataset includes a set of BRIRs that were derived from a range of publicly available binaural [datasets](https://github.com/ShanonPearce/ASH-Listening-Set/wiki/Datasets). The BRIRs were measured using dummy heads and Head and Torso Simulators (HATS) in a variety of reverberant rooms, each containing unique acoustical properties. A comprehensive set of [rooms](https://github.com/ShanonPearce/ASH-Listening-Set/wiki/Room-Summary) has been compiled including control rooms, listening rooms, offices, and studios, among other types of rooms. For each room, a set of BRIRs have been provided for a range of source directions around the head on the horizontal plane. The responses of the rooms have been enhanced in an effort to improve the plausibility of the binaural simulations on headphones, as described below.
+## Audio Spatialisation for Headphones
+### Binaural Room Impulse Responses
+This dataset includes a set of BRIRs that were derived from a range of publicly available binaural [datasets](https://github.com/ShanonPearce/ASH-Listening-Set/wiki/Datasets). The BRIRs were measured using dummy heads and Head and Torso Simulators (HATS) in a variety of reverberant rooms, each containing unique acoustical properties. A comprehensive set of [rooms](https://github.com/ShanonPearce/ASH-Listening-Set/wiki/Room-Summary) has been compiled including control rooms, listening rooms, offices, and studios, among other types of rooms. For each room, a set of BRIRs have been provided for a range of source directions around the head on the horizontal plane. The binaural responses have been enhanced in an effort to improve the quality of the binaural simulations on headphones, as described below.
 
 
 
