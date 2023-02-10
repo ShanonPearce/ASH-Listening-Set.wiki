@@ -1,4 +1,4 @@
-A summary of the binaural measurement setups for each of the rooms is provided in the table below. The rooms have been sorted by room ID. 
+The table below contains a summary of the binaural measurement setups for each of the rooms in the dataset. The rooms have been sorted by room ID. 
 
 Room ID | Room name | Listener | Source distance (m) | Source azimuth range | Source elevation range | Source/receiver position sets |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
