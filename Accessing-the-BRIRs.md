@@ -1,4 +1,4 @@
-The BRIRs in this dataset can be used to create virtual surround sound on headphones through BRIR convolution. This requires IR Convolution software that supports true stereo processing such as Equalizer APO. [Configurations for Equalizer APO](https://github.com/ShanonPearce/ASH-Listening-Set/wiki/Equalizer-APO-Configuration) are provided for each room in the dataset and for a range of common speaker configurations. Custom configurations can also be built by convolving with BRIRs corresponding to the desired source angles or positions within a room. Refer to the naming convention below to locate individual BRIRs within the dataset.
+The BRIRs in this dataset can be used to create virtual surround sound on headphones through BRIR convolution. This requires IR Convolution software that supports true stereo processing such as Equalizer APO. [Configurations for Equalizer APO](https://github.com/ShanonPearce/ASH-Listening-Set/wiki/Equalizer-APO-Configuration) are provided for each room in the dataset and for a range of common speaker configurations. Custom configurations can also be built by modifying existing configurations and selecting BRIRs corresponding to the desired source angles or positions within a room. Refer to the naming convention below to locate individual BRIRs within the dataset.
 
 ### Naming convention
 
@@ -9,7 +9,7 @@ The BRIR file names follow the naming convention below.
 Field  | Range | Description
 ------------- | ------------- | -------------
 Room_ID  | From R01 to R30 | Room ID number sorted by date added to the dataset. Refer to the [Room Summary page](https://github.com/ShanonPearce/ASH-Listening-Set/wiki/Room-Summary) for room names and room IDs.
-Position_ID  | From P1 to P3 | The ID number of each set of source and listener positions. Some rooms include multiple positional configurations. Refer to the [Measurement Setups page](https://github.com/ShanonPearce/ASH-Listening-Set/wiki/Measurement-Setups) for more information.
+Position_ID  | From P1 to P3 | The ID number of each set of source and listener positions within the room. Applicable to rooms that include multiple positional configurations. Applicable rooms can be identified in the [Measurement Setups page](https://github.com/ShanonPearce/ASH-Listening-Set/wiki/Measurement-Setups).
 Elevation | E0 | Elevation angle between source and listener in degrees. 0 corresponds to a point at the same level as the listener.
 Azimuth | From A-179 to A180 | Azimuth angle between the source and listener in degrees. Refer to the coordinate system below.
 
