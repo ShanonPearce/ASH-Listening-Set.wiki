@@ -1,6 +1,6 @@
 The table below contains a summary of the binaural measurement setups for each of the rooms in the dataset. The rooms have been sorted by room ID. 
 
-Room ID | Room name | Listener | Source distance (m) | Source azimuth range | Source elevation range | Source/receiver position sets |
+Room ID | Room name | Listener | Source distance (m) | Source azimuth range | Source elevation range | Source/receiver configurations |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
 R01 | Room Calypso | KEMAR 45BA with large ears | 2.50 | ±180°| 0° | 1
 R02 | Control Room 1 | Neumann KU100 | 2.80 | ±180°| 0° | 1
