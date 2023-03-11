@@ -44,11 +44,11 @@ Alternative HpCFs are included for headphones that were measured in multiple dat
 Filters for compatibility with in-ear headphones are provided in the `Compatibility_Filters` folder. The filter labelled `Compatibility_In-Ear_Headphones` should be used with in-ear headphones to provide compatibility with the BRIRs. A compatibility filter is not required for circumaural (over-ear) or on-ear headphones as the BRIRs in this dataset have already been made compatible with circumaural and on-ear headphones through equalisation.
 
 ### Additional Filters
-The `Additional_Filters` folder contains a number of optional filters that can be used to further improve listening experiences. A description of each filter is provided below. The below filters can be used alongside any of the individual HpCFs and BRIRs. In Equalizer APO this can be achieved by adding an additional 'convolution' command in the configuration editor and navigating to the desired filter.  
+The `Additional_Filters` folder contains a number of optional filters that can be used to further improve listening experiences. The filters can be used alongside any of the individual HpCFs and BRIRs. In Equalizer APO this can be achieved by adding an additional 'convolution' command in the configuration editor and navigating to the desired filter. A description of each filter is provided below.   
 
 * The filter labelled `Improved_Diffuse-Field_EQ` is provided as an optional improvement to the diffuse-field equalisation target and is suitable for all headphones. 
 
-* The filter labelled `Diffuse-field_EQ_for_Uncalibrated_Headphones` is a generalised equalisation filter that is suitable for use with headphones that are not diffuse-field calibrated. This filter is suitable for many in-ear headphones. Use of this filter will result in a downward slope of approximately 7dB from 20Hz-20kHz.
+* The filter labelled `Diffuse-field_EQ_for_Uncalibrated_Headphones` is a generalised equalisation filter that is intended for use with headphones that are not diffuse-field calibrated. This filter is suitable for many in-ear headphones. Use of this filter will result in a downward slope of approximately 7dB from 20Hz-20kHz.
 
 * The filter labelled `Room_Target_Inverse` is an inverse filter that can be used to remove the smooth downward slope that was applied to the rooms. This filter is recommended for headphones that are equalised to the Harman target curve or for users intending to apply their own preferred room target curve.
 
