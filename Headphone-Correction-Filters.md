@@ -53,7 +53,7 @@ The filter labelled `Room_Target_Inverse` is an inverse filter that can be used 
 The filter labelled `Diffuse-field_Target_to_Harman_Target` is a filter that will apply an approximation of the Harman headphone target to headphones that are equalised to the diffuse-field target. This will result in an increase of approximately 6dB in the low frequencies and a slight reduction in high frequencies. As the HpCFs in this dataset equalise headphones to the diffuse-field target, this filter can be used in conjunction with a HpCF to equalise a headphone to the Harman target. It is not recommended to use this filter alongside the BRIRs as the BRIRs already have a similar curve applied to them. 
 
 ### Measurements
-The HpCFs in this dataset were created using headphone impulse responses and frequency response plots from multiple data sources including HRIR datasets [5], [6], headphone measurement databases [7], and personal headphone measurements.
+The HpCFs in this dataset were created using headphone impulse responses and frequency response plots from multiple data sources including HRIR datasets [5], [6], headphone measurement databases [7], [8], and personal headphone measurements.
 
 ### References
 
@@ -71,3 +71,5 @@ The HpCFs in this dataset were created using headphone impulse responses and fre
 [6] B. Bernschutz, "Spherical Far-Field HRIR Compilation of the Neumann KU100," th-koeln, 2015 [Online]. Available: http://audiogroup.web.th-koeln.de/ku100hrir.html
 
 [7] "measurements", DIY-Audio-Heaven, 2020. [Online]. Available: https://diyaudioheaven.wordpress.com/headphones/measurements
+
+[8] "Device measurement reports", reference-audio-analyzer, 2020. [Online]. Available: https://reference-audio-analyzer.pro/en/report.php
