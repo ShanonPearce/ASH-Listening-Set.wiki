@@ -3,7 +3,7 @@ This impulse response dataset can be used with Equalizer APO, an Audio Processin
 
 ## Installation steps
 1. Download [Equalizer APO](http://sourceforge.net/projects/equalizerapo) and follow the Equalizer APO [installation tutorial](https://sourceforge.net/p/equalizerapo/wiki/Documentation/#installation-tutorial). 
-2. Download the latest release of the [ASH Listening Set](https://github.com/ShanonPearce/ASH-Listening-Set/releases/latest) and extract the `ASH-Listening-Set` folder to the location of your choice. Alternatively, clone the GitHub repository to your computer.
+2. Download the latest release of the [ASH Listening Set](https://github.com/ShanonPearce/ASH-Listening-Set/releases/latest) and extract the contents to the location of your choice. Alternatively, clone the GitHub repository to your computer.
 3. Set your sound device's default format to 44100Hz under the properties of your playback device. In Windows 10 the playback device settings can be found in `Settings -> System -> Sound -> Sound control panel`.
 
   
@@ -28,7 +28,7 @@ The BRIRs in this dataset can also be used with [HeSuVi](https://sourceforge.net
 1. If using HeSuVi for the first time, follow the installation and usage steps outlined in the [HeSuVi Wiki](https://sourceforge.net/p/hesuvi/wiki/Help/)
 1. Navigate to the `HeSuVi_BRIRs` folder within the dataset and copy the `hrir` folder into the HeSuVi installation folder (usually located at: C:\Program Files\EqualizerAPO\config\HeSuVi).
 2. Open HeSuVi and the rooms will be listed under the `Common HRIRs` section as per the screenshot below.
-3. If using one of the equaliser presets included in HeSuVi, it is recommended to also use the provided `Room_Target_Inverse` filter as the room target curve applied to the BRIRs may result in excessive low frequency boost when paired with other headphone EQ methods. Add a new `convolution` command to your `config.txt` file, then navigate to the `Additional_Filters` folder and select the `Room_Target_Inverse.wav` filter.
+3. If using one of the equaliser presets included in HeSuVi, it is recommended to also use the provided `Room_Target_Inverse` filter as the room target curve applied to the BRIRs may result in an excessive low frequency boost when paired with other headphone EQ methods. Add a new `convolution` command to your `config.txt` file, then navigate to the `Additional_Filters` folder and select the `Room_Target_Inverse.wav` filter.
 
 ![Selecting BRIRs in HeSuVi](https://github.com/ShanonPearce/ASH-Listening-Set/blob/main/Wiki-Images/HeSuVI%20Sample.png)
 
@@ -38,7 +38,7 @@ The BRIRs in this dataset can also be used with [HeSuVi](https://sourceforge.net
 
 * If your audio device does not support a 7.1 surround channel configuration, a virtual audio device such as [VB-Audio Virtual Cable](https://www.vb-audio.com/Cable/index.htm) or [Voicemeeter](https://www.vb-audio.com/Voicemeeter/index.htm) can be used for audio processing in place of your regular audio playback device. Equalizer APO can be installed on the virtual audio device which can be configured for 7.1 audio, and the output of the virtual audio device can be sent to your regular audio playback device.
 
-* Ensure that the BRIRs are at the correct relative path. The 'E-APO_Configs' folder and the 'BRIRs' folder must be located in the same folder for the files to be read by the E-APO configurations.
+* Ensure that the BRIRs are at the correct relative path. The 'E-APO_Configs' folder and the 'BRIRs' folder must have the same parent folder for the files to be read by the E-APO configurations.
 
 * The convolution, pre-amplification, and include commands can be placed in any order.
 
