@@ -6,7 +6,7 @@ This dataset includes headphone correction filters (HpCFs) for a wide range of c
 
 
 ### Headphones
-The dataset includes headphones from a wide range of headphone manufacturers including AKG, Audeze, Audio-Technica, Beyerdynamic, HiFiMAN, & Sennheiser, among many others. Headphone types supported include circumaural, in-ear, and on-ear headphones.
+The dataset includes headphones from a wide range of headphone manufacturers including AKG, Audeze, Audio-Technica, Beyerdynamic, HiFiMAN, & Sennheiser, among many others. Headphone types supported include over-ear, in-ear, and on-ear headphones.
 
 The complete list of headphones is found in the [`HpCFs\FIRs`](https://github.com/ShanonPearce/ASH-Listening-Set/tree/main/HpCFs/FIRs) directory. 
 
@@ -41,7 +41,7 @@ Alternative HpCFs are included for headphones that were measured in multiple dat
 
 
 ### Compatibility Filters
-Filters for compatibility with in-ear headphones are provided in the `Compatibility_Filters` folder. The filter labelled `Compatibility_In-Ear_Headphones` should be used with in-ear headphones to provide compatibility with the BRIRs. A compatibility filter is not required for circumaural (over-ear) or on-ear headphones as the BRIRs in this dataset have already been made compatible with circumaural and on-ear headphones through equalisation.
+Filters for compatibility with in-ear headphones are provided in the `Compatibility_Filters` folder. The filter labelled `Compatibility_In-Ear_Headphones` should be used with in-ear headphones to provide compatibility with the BRIRs. A compatibility filter is not required for over-ear or on-ear headphones as the BRIRs in this dataset have already been made compatible with over-ear and on-ear headphones through equalisation.
 
 ### Additional Filters
 The `Additional_Filters` folder contains a number of optional filters that can be used to further improve listening experiences. The filters can be used alongside any of the individual HpCFs and BRIRs. More information can be found [`here`](https://github.com/ShanonPearce/ASH-Listening-Set/wiki/Additional-Filters).   
