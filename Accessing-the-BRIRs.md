@@ -45,29 +45,29 @@ The BRIRs in the `HeSuVi_BRIRs\hrir\44` folder are provided as 14 channel WAV fi
 ## Channel Mapping
 ### Azimuth-specific BRIRs
 The channel mapping for the 2 channel azimuth-specific BRIRs is as follows:
-1. X deg azimuth source - L ear
-2. X deg azimuth source - R ear
+1. X degree azimuth source - L ear
+2. X degree azimuth source - R ear
 
 ### True Stereo BRIRs
 The channel mapping for the 4 channel true stereo BRIRs is as follows:
-1. -30 deg azimuth source - L ear
-2. -30 deg azimuth source - R ear
-3. +30 deg azimuth source - L ear
-4. +30 deg azimuth source - R ear
+1. -30 degree azimuth source - L ear
+2. -30 degree azimuth source - R ear
+3. +30 degree azimuth source - L ear
+4. +30 degree azimuth source - R ear
 
 ### HeSuVi BRIRs
 The channel mapping for the 14 channel HeSuVi BRIRs is as follows:
-1. -30 deg azimuth source - L ear
-2. -30 deg azimuth source - R ear
-3. -90 deg azimuth source - L ear
-4. -90 deg azimuth source - R ear
-5. -135 deg azimuth source - L ear
-6. -135 deg azimuth source - R ear
-7. 0 deg azimuth source - L ear
-8. +30 deg azimuth source - R ear
-9. +30 deg azimuth source - L ear
-10. +90 deg azimuth source - R ear
-11. +90 deg azimuth source - L ear
-12. +135 deg azimuth source - R ear
-13. +135 deg azimuth source - L ear
-14. 0 deg azimuth source - R ear
+1. -30 degree azimuth source - L ear
+2. -30 degree azimuth source - R ear
+3. -90 degree azimuth source - L ear
+4. -90 degree azimuth source - R ear
+5. -135 degree azimuth source - L ear
+6. -135 degree azimuth source - R ear
+7. 0 degree azimuth source - L ear
+8. +30 degree azimuth source - R ear
+9. +30 degree azimuth source - L ear
+10. +90 degree azimuth source - R ear
+11. +90 degree azimuth source - L ear
+12. +135 degree azimuth source - R ear
+13. +135 degree azimuth source - L ear
+14. 0 degree azimuth source - R ear
