@@ -44,19 +44,19 @@ The BRIRs in the `HeSuVi_BRIRs\hrir\44` folder are provided as 14 channel WAV fi
 
 ## Channel Mapping
 ### Azimuth-specific BRIRs
-The channel mapping for the azimuth-specific BRIRs is as follows:
+The channel mapping for the 2 channel azimuth-specific BRIRs is as follows:
 1. X deg azimuth source - L ear
 2. X deg azimuth source - R ear
 
 ### True Stereo BRIRs
-The channel mapping for the true stereo BRIRs is as follows:
+The channel mapping for the 4 channel true stereo BRIRs is as follows:
 1. -30 deg azimuth source - L ear
 2. -30 deg azimuth source - R ear
 3. +30 deg azimuth source - L ear
 4. +30 deg azimuth source - R ear
 
 ### HeSuVi BRIRs
-The channel mapping for the HeSuVi BRIRs is as follows:
+The channel mapping for the 14 channel HeSuVi BRIRs is as follows:
 1. -30 deg azimuth source - L ear
 2. -30 deg azimuth source - R ear
 3. -90 deg azimuth source - L ear
