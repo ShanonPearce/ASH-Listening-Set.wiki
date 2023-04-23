@@ -34,3 +34,4 @@ R28 | Small Room F | FABIAN HATS | 3.55 | ±180° | 0° | 1
 R29 | Small Room G | FABIAN HATS (P1), Neumann KU100 (P2) | 3.25 | ±180° | 0° | 2
 R30 | Laboratory | Neumann KU100 | 3.49 (P1), 2.18 (P2) | ±180° | 0° | 2
 R31 | Small Room J | B&K HATS Type 4100 (P1), Neumann KU100 (P2) | 3.2 | ±180° | 0° | 2
+R32 | ASH Listening Room | Neumann KU100 | 2.5 | ±180° | ±60° | 1
