@@ -14,7 +14,7 @@ Field  | Range | Description
 ------------- | ------------- | -------------
 Room_ID  | From R01 to R31 | Room ID number sorted by date added to the dataset. Refer to the [Room Summary page](https://github.com/ShanonPearce/ASH-Listening-Set/wiki/Room-Summary) for room names and room IDs.
 Position_ID  | From P1 to P3 | The ID number of each set of source and listener positions within the room. Applicable to rooms that include multiple positional configurations. Applicable rooms can be identified in the [Measurement Setups page](https://github.com/ShanonPearce/ASH-Listening-Set/wiki/Measurement-Setups).
-Elevation | E-60 to E60 | Elevation angle between source and listener in degrees. Refer to the coordinate system below. Applicable to rooms that include multiple elevation angles. Applicable rooms can be identified in the [Measurement Setups page](https://github.com/ShanonPearce/ASH-Listening-Set/wiki/Measurement-Setups).
+Elevation | From E-60 to E60 | Elevation angle between source and listener in degrees. Refer to the coordinate system below. Applicable to rooms that include multiple elevation angles. Applicable rooms can be identified in the [Measurement Setups page](https://github.com/ShanonPearce/ASH-Listening-Set/wiki/Measurement-Setups).
 Azimuth | From A-179 to A180 | Azimuth angle between the source and listener in degrees. Refer to the coordinate system below.
 
 
@@ -25,7 +25,7 @@ The azimuth angles between the source and the listener’s head follow the coord
 ![Azimuths](https://github.com/ShanonPearce/ASH-BRIRs/blob/master/Images/Azimuths.PNG)
 
 #### Elevation
-Positive elevation values correspond to points above the listener while negative values correspond to points below the listener. An elevation of 0 corresponds to a point at the same level as the listener. 
+Positive elevation angles correspond to points above the listener while negative angles correspond to points below the listener. An elevation of 0 corresponds to a point at the same level as the listener. 
 
 ### Format
 The azimuth-specific BRIRs are provided as 2 channel WAV files with a sampling rate of 44100Hz and a bit depth of 24 bits per sample. 
