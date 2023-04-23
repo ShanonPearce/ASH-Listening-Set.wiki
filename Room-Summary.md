@@ -33,3 +33,4 @@ R28 | Small Room F | N/A | Small-sized virtual room | N/A | No | 0.433
 R29 | Small Room G | N/A | Small-sized virtual room | N/A | No | 0.428
 R30 | Laboratory | N/A | Virtual laboratory | N/A | No | 0.384
 R31 | Small Room J | N/A | Small-sized virtual room | N/A | No | 0.427
+R32 | ASH Listening Room | N/A | Virtual listening room | N/A | No | 0.35
