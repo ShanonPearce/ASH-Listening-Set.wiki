@@ -36,7 +36,7 @@ The HpCF file names follow the naming convention below.
 
 `HpCF_<manufacturer>_<headphone_model>__<alternative>.WAV`	
 
-Alternative HpCFs are included for headphones that were measured in multiple datasets. HpCFs are provided for each headphone measurement sample and are indicated by `Sample_A` to `Sample_Z` in the `alternative` field. Averaged HpCFs are provided for each applicable headphone and are indicated by `Average` in the `alternative` field. Magnitude response plots are also provided for each HpCF to allow for easy comparison of different alternatives.
+Alternative HpCFs are included for headphones that were measured in multiple datasets. An alternative HpCF is provided for each headphone measurement sample and is indicated by `Sample_A` to `Sample_Z` in the `alternative` field. Averaged HpCFs are provided for each applicable headphone and are indicated by `Average` in the `alternative` field. Magnitude response plots are also provided for each HpCF to allow for easy comparison of different alternatives.
 
 
 
