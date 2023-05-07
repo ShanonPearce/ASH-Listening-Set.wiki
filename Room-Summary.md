@@ -19,18 +19,19 @@ R14 | Seminar Room | University of Surrey | Medium–large sized seminar/present
 R15 | Room HU201 | TU Ilmenau | Seminar/presentation room  | N/A | Yes | 0.383
 R16 | Rehabilitation Room | TU Ilmenau | Room for rehabilitation of hearing diseases | N/A | Yes | 0.399
 R17 | Coupled Rooms | RWTH Aachen | Laboratory & reverberation chamber | N/A | Yes | 0.379 
-R18 | Small Room I | N/A | Small-sized virtual room | N/A | No | 0.397
+R18 | Small Room I | N/A | Small-sized virtual room | N/A | Yes | 0.397
 R19 | TV Studio | TU Ilmenau | TV Studio | 19.50 x 11.50 x 5.50  | Yes| 0.421
-R20 | Small Room A | N/A | Small-sized virtual room | N/A | No | 0.368
-R21 | Small Room B | N/A | Small-sized virtual room | N/A | No | 0.376
-R22 | Small Room H | N/A | Small-sized virtual room | N/A | No | 0.353
-R23 | Small Room C | N/A | Small-sized virtual room | N/A | No | 0.370
-R24 | Small Room D | N/A | Small-sized virtual room | N/A | No | 0.332
-R25 | Small Room E | N/A | Small-sized virtual room | N/A | No | 0.368
-R26 | Studio | N/A | Small-sized virtual studio | N/A | No | 0.408 
-R27 | Lecture Room | N/A | Virtual lecture room | N/A | No | 0.458
-R28 | Small Room F | N/A | Small-sized virtual room | N/A | No | 0.433
-R29 | Small Room G | N/A | Small-sized virtual room | N/A | No | 0.428
+R20 | Small Room A | N/A | Small-sized virtual room | N/A | Yes | 0.368
+R21 | Small Room B | N/A | Small-sized virtual room | N/A | Yes | 0.376
+R22 | Small Room H | N/A | Small-sized virtual room | N/A | Yes | 0.353
+R23 | Small Room C | N/A | Small-sized virtual room | N/A | Yes | 0.370
+R24 | Small Room D | N/A | Small-sized virtual room | N/A | Yes | 0.332
+R25 | Small Room E | N/A | Small-sized virtual room | N/A | Yes | 0.368
+R26 | Studio A | N/A | Virtual studio | N/A | Yes | 0.408 
+R27 | Lecture Room | N/A | Virtual lecture room | N/A | Yes | 0.458
+R28 | Small Room F | N/A | Small-sized virtual room | N/A | Yes | 0.433
+R29 | Small Room G | N/A | Small-sized virtual room | N/A | Yes | 0.428
 R30 | Laboratory | N/A | Virtual laboratory | N/A | No | 0.384
-R31 | Small Room J | N/A | Small-sized virtual room | N/A | No | 0.427
-R32 | ASH Listening Room | N/A | Virtual listening room | N/A | No | 0.35
+R31 | Small Room J | N/A | Small-sized virtual room | N/A | Yes | 0.427
+R32 | ASH Listening Room | N/A | Virtual listening room | N/A | No | 0.350
+R33 | Studio B | N/A | Virtual studio | N/A | Yes | 0.393 
