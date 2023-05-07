@@ -28,10 +28,11 @@ R22 | Small Room H | KEMAR DB-4004 with normal ears | 3.91  | ±180° | 0° | 1
 R23 | Small Room C | Neumann KU100 | 2.60 | ±180° | 0° | 1
 R24 | Small Room D | B&K HATS Type 4100 | 3.00 | ±180° | 0° | 1
 R25 | Small Room E | Neumann KU100 | 3.00 | ±180° | 0° | 1
-R26 | Studio | Neumann KU100 | 3.82 | ±180° | 0° | 1
+R26 | Studio A | Neumann KU100 | 3.82 | ±180° | 0° | 1
 R27 | Lecture Room B | Neumann KU100 | 3.99 | ±180° | 0° | 1
 R28 | Small Room F | FABIAN HATS | 3.55 | ±180° | 0° | 1
-R29 | Small Room G | FABIAN HATS (P1), Neumann KU100 (P2) | 3.25 | ±180° | 0° | 2
+R29 | Small Room G | FABIAN HATS (P1), Neumann KU100 (P2) | 3.50 | ±180° | 0° | 2
 R30 | Laboratory | Neumann KU100 | 3.49 (P1), 2.18 (P2) | ±180° | 0° | 2
-R31 | Small Room J | B&K HATS Type 4100 (P1), Neumann KU100 (P2) | 3.2 | ±180° | 0° | 2
-R32 | ASH Listening Room | Neumann KU100 | 2.5 | ±180° | ±60° | 1
+R31 | Small Room J | B&K HATS Type 4100 (P1), Neumann KU100 (P2) | 3.20 | ±180° | 0° | 2
+R32 | ASH Listening Room | Neumann KU100 | 2.50 | ±180° | ±60° | 1
+R33 | Studio B | Neumann KU100 | 3.80 | ±180° | 0° | 1
