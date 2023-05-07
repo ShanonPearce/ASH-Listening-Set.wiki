@@ -12,7 +12,7 @@ The azimuth-specific BRIRs are located in the `BRIRs` folder and follow the nami
 
 Field  | Range | Description
 ------------- | ------------- | -------------
-Room_ID  | From R01 to R31 | Room ID number sorted by date added to the dataset. Refer to the [Room Summary page](https://github.com/ShanonPearce/ASH-Listening-Set/wiki/Room-Summary) for room names and room IDs.
+Room_ID  | From R01 to R33 | Room ID number sorted by date added to the dataset. Refer to the [Room Summary page](https://github.com/ShanonPearce/ASH-Listening-Set/wiki/Room-Summary) for room names and room IDs.
 Position_ID  | From P1 to P3 | The ID number of each set of source and listener positions within the room. Applicable to rooms that include multiple positional configurations. Applicable rooms can be identified in the [Measurement Setups page](https://github.com/ShanonPearce/ASH-Listening-Set/wiki/Measurement-Setups).
 Elevation | From E-60 to E60 | Elevation angle between source and listener in degrees. Refer to the coordinate system below. Applicable to rooms that include multiple elevation angles. Applicable rooms can be identified in the [Measurement Setups page](https://github.com/ShanonPearce/ASH-Listening-Set/wiki/Measurement-Setups).
 Azimuth | From A-179 to A180 | Azimuth angle between the source and listener in degrees. Refer to the coordinate system below.
