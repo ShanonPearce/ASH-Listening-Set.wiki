@@ -1,6 +1,6 @@
 The table below contains a summary of the binaural measurement setups used in each of the rooms in the dataset. The rooms have been sorted by room ID. 
 
-Room ID | Room name | Listener | Source distance (m) | Source azimuth range | Source elevation range | Source/receiver configurations |
+Room ID | Room name | Listener | Source Distance (m) | Source Azimuth Range | Source Elevation Range | Source/Receiver Configurations |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
 R01 | Room Calypso | KEMAR 45BA with large ears | 2.50 | ±180°| 0° | 1
 R02 | Control Room 1 | Neumann KU100 | 2.80 | ±180°| 0° | 1
@@ -9,7 +9,7 @@ R04 | Listening Room | B&K HATS Type 4100 | 3.10 | ±180°| 0° | 1
 R05A | Audio Lab (with absorbers) | KEMAR 45BA with large ears | 2.50 | ±180°| 0° | 1
 R05B | Audio Lab (without absorbers) | KEMAR 45BA with large ears | 2.50 | ±180°| 0° | 1
 R06 | Seminar Room, TU Ilmenau | KEMAR | 3.00 | ±180° | 0° | 1
-R07 | Conference Room | KEMAR 45BA with large ears (P1,P2) and small ears (P3) | 2.50 | ±180° | 0° | 3
+R07 | Conference Room | KEMAR 45BA with large ears (C1,C2) and small ears (C3) | 2.50 | ±180° | 0° | 3
 R08 | Room Spirit | KEMAR 45BA with large ears  | 2.00 | ±120° | 0° | 1
 R09 | Adream Laboratory | KEMAR 45BB-4 | 4.80  | ±90° | 0° | 1
 R10 | Room Auditorium 3 | KEMAR 45BA with large ears | 4.00 | ±180° | 0° | 1
@@ -31,8 +31,9 @@ R25 | Small Room E | Neumann KU100 | 3.00 | ±180° | 0° | 1
 R26 | Studio A | Neumann KU100 | 3.82 | ±180° | 0° | 1
 R27 | Lecture Room B | Neumann KU100 | 3.99 | ±180° | 0° | 1
 R28 | Small Room F | FABIAN HATS | 3.55 | ±180° | 0° | 1
-R29 | Small Room G | FABIAN HATS (P1), Neumann KU100 (P2) | 3.50 | ±180° | 0° | 2
-R30 | Laboratory | Neumann KU100 | 3.49 (P1), 2.18 (P2) | ±180° | 0° | 2
-R31 | Small Room J | B&K HATS Type 4100 (P1), Neumann KU100 (P2) | 3.20 | ±180° | 0° | 2
-R32 | ASH Listening Room | Neumann KU100 | 2.50 | ±180° | ±60° | 1
+R29 | Small Room G | FABIAN HATS (C1), Neumann KU100 (C2) | 3.50 | ±180° | 0° | 2
+R30 | Laboratory | Neumann KU100 | 3.49 (C1), 2.18 (C2) | ±180° | 0° | 2
+R31 | Small Room J | B&K HATS Type 4100 (C1), Neumann KU100 (C2) | 3.20 | ±180° | 0° | 2
+R32 | ASH Listening Room | Neumann KU100 (C1), KEMAR (C2)  | 2.50 | ±180° | ±60° | 2
 R33 | Studio B | Neumann KU100 | 3.80 | ±180° | 0° | 1
+R34 | Small Room K | KEMAR (C1), Neumann KU100 (C2) | 3.00 | ±180° | 0° | 2
