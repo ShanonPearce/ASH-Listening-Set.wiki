@@ -1,4 +1,4 @@
-The `Additional_Filters` folder contains a number of optional filters that can be used to further improve listening experiences. The filters can be used alongside any of the individual HpCFs and BRIRs. In Equalizer APO this can be achieved by adding an additional 'convolution' command in the configuration editor and navigating to the desired filter. A description of each filter is provided below. The filters have been categorised by headphone related, room related, or HRTF related filters.  
+The `Additional_Filters` folder contains a number of optional filters that can be used to further improve listening experiences. The filters can be used alongside any of the individual HpCFs and BRIRs. In Equalizer APO this can be achieved by adding an additional 'convolution' command in the configuration editor and navigating to the desired filter. A description of each filter is provided below. The filters have been categorised below as headphone related, room related, or binaural audio related filters.  
 
 ## Headphone Related Filters
 ### Improved Diffuse-Field EQ
@@ -18,7 +18,7 @@ The filter labelled `Low_Frequency_Roll-off_Compensation` is a generalised equal
 ### Room Target Inverse
 The filter labelled `Room_Target_Inverse` is an inverse filter that can be used to remove the smooth downward slope that was applied to the rooms. This filter is recommended for headphones that are equalised to the Harman target curve or for users intending to apply their own preferred room target curve.
 
-## HRTF Related Filters
+## Binaural Audio Related Filters
 
 ### Headphone Pinna Compensation for Binaural Audio
-The filter labelled `Headphone_Pinna_Compensation_for_Binaural_Audio` is an inverse filter that can be used to remove the spectral colouration introduced by the listener's pinna during binaural reproduction on headphones. This filter can be used to make a binaural audio signal (such as a binaural recording or a 3D audio simulation) more compatible with on-ear and around-ear headphones. This is not required for in-ear headphones due to differences in pinna interaction. This filter can be used alongside any of the provided HpCFs however it is not recommended to use it with the BRIRs as the BRIRs in this dataset have already been equalised with this filter. 
+The filter labelled `Headphone_Pinna_Compensation_for_Binaural_Audio` is an inverse filter that can be used to remove the spectral colouration introduced by the listener's pinna during binaural reproduction on headphones. This filter can be used to improve compatibility of binaural audio signals (such as binaural recordings or a 3D audio simulations) with on-ear and around-ear headphones. This is not required for in-ear headphones due to differences in pinna interaction. This filter can be used alongside any of the provided HpCFs however it is not recommended to use it with the BRIRs in this dataset as they have already been equalised with this filter. 
