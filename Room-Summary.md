@@ -1,6 +1,6 @@
 The table below contains a summary of the rooms included in the dataset. The rooms have been sorted by room ID. 
 
-Room ID | Room name | Room location | Room type  | Room dimensions (m) (l x w x h) | Reduced Reverberation? | RT60 (s)
+Room ID | Room Name | Room Location | Room Type  | Room Dimensions (m) (l x w x h) | Reduced Reverberation? | RT60 (s)
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
 R01 | Room Calypso | TU Berlin | Listening room | 5.00 x 5.50 x 3.00 | No | 0.306 |
 R02 | Control Room 1 | WDR Broadcast Studios | Control room | 6.85 x 5.48 X 2.47 | No | 0.235 | 
@@ -31,7 +31,8 @@ R26 | Studio A | N/A | Virtual studio | N/A | Yes | 0.408
 R27 | Lecture Room | N/A | Virtual lecture room | N/A | Yes | 0.458
 R28 | Small Room F | N/A | Small-sized virtual room | N/A | Yes | 0.433
 R29 | Small Room G | N/A | Small-sized virtual room | N/A | Yes | 0.428
-R30 | Laboratory | N/A | Virtual laboratory | N/A | No | 0.384
+R30 | Laboratory | N/A | Virtual laboratory | N/A | Yes | 0.384
 R31 | Small Room J | N/A | Small-sized virtual room | N/A | Yes | 0.427
 R32 | ASH Listening Room | N/A | Virtual listening room | N/A | No | 0.350
 R33 | Studio B | N/A | Virtual studio | N/A | Yes | 0.393 
+R34 | Small Room K | N/A | Small-sized virtual room | N/A | Yes | 0.402
