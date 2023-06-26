@@ -60,9 +60,9 @@ The HpCFs in this dataset were created using headphone impulse responses and fre
 
 [4] Møller, H. et al.: "Design Criteria for Headphones.", J. Audio Eng. Soc., 43(4), pp. 218-232, 1995 
 
-[5] B. Fabian, “The FABIAN head-related transfer function data base,” depositonce, 2017 [Dataset]. Available: https://doi.org/10.14279/depositonce-5718
+[5] B. Fabian, “The FABIAN head-related transfer function data base”, depositonce, 2017 [Dataset]. Available: https://doi.org/10.14279/depositonce-5718
 
-[6] B. Bernschutz, "Spherical Far-Field HRIR Compilation of the Neumann KU100," th-koeln, 2015 [Online]. Available: http://audiogroup.web.th-koeln.de/ku100hrir.html
+[6] B. Bernschutz, "Spherical Far-Field HRIR Compilation of the Neumann KU100", th-koeln, 2015 [Online]. Available: http://audiogroup.web.th-koeln.de/ku100hrir.html
 
 [7] "measurements", DIY-Audio-Heaven, 2020. [Online]. Available: https://diyaudioheaven.wordpress.com/headphones/measurements
 
