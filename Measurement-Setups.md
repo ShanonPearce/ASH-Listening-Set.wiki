@@ -36,4 +36,4 @@ R30 | Laboratory | Neumann KU100 | 3.49 (C1), 2.18 (C2) | ±180° | 0° | 2
 R31 | Small Room J | B&K HATS Type 4128 (C1), Neumann KU100 (C2) | 3.20 | ±180° | 0° | 2
 R32 | ASH Listening Room | Neumann KU100 (C1), KEMAR with large ears (C2), KEMAR with normal ears (C3), B&K HATS Type 4128 (C4)  | 2.50 | ±180° | ±60° (C1,C2), ±45° (C3), ±30° (C4) | 4
 R33 | Studio B | Neumann KU100 | 3.80 | ±180° | 0° | 1
-R34 | Small Room K | KEMAR with normal ears (C1,C2), KEMAR with large ears (C3,C4), Neumann KU100 (C5,C6) | 2.5 (C1,C3,C5),3.5 (C2,C4,C6) | ±180° | 0° | 6
+R34 | Small Room K | KEMAR with normal ears (C1,C2), KEMAR with large ears (C3,C4), Neumann KU100 (C5,C6) | 2.5 (C1,C3,C5), 3.5 (C2,C4,C6) | ±180° | 0° | 6
