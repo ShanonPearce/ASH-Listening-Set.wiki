@@ -1,17 +1,20 @@
-The `Additional_Filters` folder contains a number of optional filters that can be used to further optimise and improve listening experiences. The filters can be used alongside the provided HpCFs and BRIRs. In Equalizer APO this can be achieved by adding an additional 'convolution' command in the configuration editor and selecting the desired filter from the `Additional_Filters` folder. A description of each filter is provided below. The filters have been categorised below as headphone related, room related, or binaural audio related filters.  
+The `Additional_Filters` folder contains a number of optional filters that can be used alongside the provided HpCFs and BRIRs to further optimise and improve listening experiences. In Equalizer APO this can be achieved by adding an additional 'convolution' command in the configuration editor and selecting the desired filter from the `Additional_Filters` folder. A description of each filter is provided below. The filters have been categorised as headphone related, room related, or binaural audio related filters.  
 
 ## Headphone Related Filters
-### Improved Diffuse-Field EQ
-The filter labelled `Improved_Diffuse-Field_EQ` is provided as an optional improvement to the diffuse-field equalisation target. This filter is suitable for all headphones. 
+### Diffuse-Field Target to ASH Around-Ear+On-Ear Target
+The filter labelled `Diffuse-Field_Target_to_ASH_Around-Ear+On-Ear_Target` is provided as an optional improvement to the diffuse-field equalisation target. This filter can be used alongside the provided HpCFs and is suitable for around-ear and on-ear headphones. 
+
+### Diffuse-Field Target to ASH In-Ear Target
+The filter labelled `Diffuse-Field_Target_to_ASH_In-Ear_Target` is provided as an optional improvement to the diffuse-field equalisation target. This filter can be used alongside the provided HpCFs and is suitable for in-ear headphones. 
 
 ### Diffuse-field EQ for Uncalibrated Headphones
-The filter labelled `Diffuse-field_EQ_for_Uncalibrated_Headphones` is a generalised equalisation filter that is intended for use with headphones that are not diffuse-field calibrated. This filter is suitable for many in-ear headphones. Use of this filter will result in a downward slope of approximately 7dB from 20Hz-20kHz.
+The filter labelled `Diffuse-field_EQ_for_Uncalibrated_Headphones` is a generalised equalisation filter that is intended for use with headphones that are not diffuse-field calibrated. Use of this filter will result in a downward slope of approximately 4dB from 20Hz-20kHz.
 
 ### Diffuse-field Target to Harman_Target
 The filter labelled `Diffuse-field_Target_to_Harman_Target` can be used to apply an approximation of the Harman headphone target to headphones that are equalised to the diffuse-field target. This will result in an increase of approximately 6dB in the low frequencies and a slight reduction in high frequencies. As the HpCFs in this dataset aim to equalise headphones to the diffuse-field target, this filter can be used in conjunction with a HpCF to equalise a headphone to the Harman target. It is not recommended to use this filter alongside the BRIRs as a similar room target curve has already been applied to the BRIRs. 
 
 ### Low Frequency Roll-off Compensation
-The filter labelled `Low_Frequency_Roll-off_Compensation` is a generalised equalisation filter that is suitable for use with most headphone models. The purpose of this filter is to compensate the low frequency roll-off that is typically present below 100Hz in many headphones. Use of this filter will result in a gain of approximately 4dB at 20Hz.
+The filter labelled `Low_Frequency_Roll-off_Compensation` is a generalised equalisation filter that is suitable for headphones that are lacking in Sub-bass. The purpose of this filter is to compensate the low frequency roll-off that is typically present below 100Hz in many headphones. Use of this filter will result in a gain of approximately 4dB at 20Hz. This filter can be used alongside the provided HpCFs.
 
 ## Room Related Filters
 
