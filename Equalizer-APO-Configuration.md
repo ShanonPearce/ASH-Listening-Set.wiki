@@ -1,5 +1,5 @@
 
-This impulse response dataset can be used with Equalizer APO, an Audio Processing Object (APO) for Windows featuring convolution capabilities. Instructions on how to configure Equalizer APO to use the impulse responses for headphone correction and room simulation are provided below. 
+This dataset can be used with Equalizer APO, an Audio Processing Object (APO) for Windows featuring convolution capabilities. Instructions on how to configure Equalizer APO to use the provided filters for headphone correction and BRIRs for room simulation are provided below. 
 
 ## Installation steps
 1. Download [Equalizer APO](http://sourceforge.net/projects/equalizerapo) and follow the Equalizer APO [installation tutorial](https://sourceforge.net/p/equalizerapo/wiki/Documentation/#installation-tutorial). 
@@ -41,7 +41,7 @@ The BRIRs and Graphic EQ filters in this dataset can also be used with [HeSuVi](
 
 ![Selecting HpCFs in HeSuVi](https://github.com/ShanonPearce/ASH-Listening-Set/blob/main/Wiki-Images/HeSuVi%20Sample%20HpCFs.PNG)
 
-4. If using one of the equaliser presets included in HeSuVi, it is recommended to also use the provided `Room_Target_Inverse` filter as the room target curve applied to the BRIRs may result in an excessive low frequency boost when paired with other headphone EQ methods. The `eq\_ASH_Additional_Filters\Room_Target_Inverse` graphic EQ filter, along with any other additional filter, can be included as an additional filter either beforehand or afterwards under the `Addtional` tab.
+6. If using one of the equaliser presets included in HeSuVi, it is recommended to also use the provided `Room_Target_Inverse` filter as the room target curve applied to the BRIRs may result in an excessive low frequency boost when paired with other headphone EQ methods. The `eq\_ASH_Additional_Filters\Room_Target_Inverse` graphic EQ filter, along with any other additional filter, can be included as an additional filter either beforehand or afterwards under the `Addtional` tab.
 
 
 
