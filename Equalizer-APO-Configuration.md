@@ -10,13 +10,18 @@ This impulse response dataset can be used with Equalizer APO, an Audio Processin
 
 ## Configuration steps
 ### Clipping Prevention
-1. In the configuration editor, add a `Preamp` to your `config.txt` file to reduce any clipping that may result from the convolution. The dB value required varies depending on the speaker configuration and filters selected. The analysis panel may be used to identify potential clipping. Alternatively, the [Peace interface](https://sourceforge.net/projects/peace-equalizer-apo-extension/) may be used to adjust pre-amplification as it offers automatic clipping prevention. 
+* In the configuration editor, add a `Preamp` to your `config.txt` file to reduce any clipping that may result from the convolution. The dB value required varies depending on the speaker configuration and filters selected. The analysis panel may be used to identify potential clipping. Alternatively, the [Peace interface](https://sourceforge.net/projects/peace-equalizer-apo-extension/) may be used to adjust pre-amplification as it offers automatic clipping prevention. 
 ### Headphone Correction
-2. Add a new `convolution` command to your `config.txt` file, then navigate to the `HpCFs\FIRs` folder and select the desired HpCF WAV file for headphone correction. Refer to the [HpCF page](https://github.com/ShanonPearce/ASH-Listening-Set/wiki/Headphone-Correction-Filters) for more information. 
-3. A compatibility filter will also be required if you are using in-ear headphones with the BRIRs. Add a new convolution command, then navigate to the `Compatibility_Filters` folder and select the 'Compatibility_In-Ear_Headphones' WAV file. A compatibility filter is not required for over-ear or on-ear headphones. 
-4. Alternatively for steps 2 and 3, include a HpCF convolution template and modify it by selecting the desired HpCF WAV file. 
+Headphone correction can be achieved through either IR convolution or Graphic Equalizer configurations, as per below.
+#### IR Convolution
+* Add a new `convolution` command to your `config.txt` file, then navigate to the `HpCFs\FIRs` folder and select the desired HpCF WAV file for headphone correction. Refer to the [HpCF page](https://github.com/ShanonPearce/ASH-Listening-Set/wiki/Headphone-Correction-Filters) for more information. 
+* A compatibility filter will also be required if you are using in-ear headphones with the BRIRs. Add a new `convolution` command, then navigate to the `Compatibility_Filters\FIRs` folder and select the 'Compatibility_In-Ear_Headphones' WAV file. A compatibility filter is not required for over-ear or on-ear headphones. 
+#### Graphic EQ
+As an alternative to IR convolution, the provided graphic EQ filters can be used. 
+* Add a new `Include` command to your `config.txt` file, then navigate to the `HpCFs\Graphic_EQ` folder and select the desired HpCF graphic EQ file for headphone correction. 
+* A compatibility filter will also be required if you are using in-ear headphones with the BRIRs. Add a new `Include` command, then navigate to the `Compatibility_Filters\Graphic_EQ` folder and select the 'Compatibility_In-Ear_Headphones' txt file.
 ### Binaural Room Simulation
-5. Add a new `Include` control to your `config.txt` file, then navigate to the `E-APO_Configs` folder and select a BRIR convolution configuration file for binaural room simulation. A set of BRIR convolution configuration files are included in the dataset for each [room](https://github.com/ShanonPearce/ASH-Listening-Set/wiki/Room-Summary) and for a range of common speaker configurations.
+* Add a new `Include` control to your `config.txt` file, then navigate to the `E-APO_Configs` folder and select a BRIR convolution configuration file for binaural room simulation. A set of BRIR convolution configuration files are included in the dataset for each [room](https://github.com/ShanonPearce/ASH-Listening-Set/wiki/Room-Summary) and for a range of common speaker configurations.
 
 
 ![Sample config.txt in the configuration editor](https://github.com/ShanonPearce/ASH-Listening-Set/blob/main/Wiki-Images/E-APO%20Sample.PNG)
@@ -24,13 +29,20 @@ Sample config.txt in the configuration editor
 
 ## HeSuVi Configuration
 
-The BRIRs in this dataset can also be used with [HeSuVi](https://sourceforge.net/projects/hesuvi/), a headphone surround virtualization tool for Equalizer APO. The BRIRs located in the `HeSuVi_BRIRs` folder are provided in the format HeSuVi can read. The below steps can be followed as an alternative to using the provided BRIR convolution configuration files.
-1. If using HeSuVi for the first time, follow the installation and usage steps outlined in the [HeSuVi Wiki](https://sourceforge.net/p/hesuvi/wiki/Help/)
-1. Navigate to the `HeSuVi_BRIRs` folder within the dataset and copy the `hrir` folder into the HeSuVi installation folder (usually located at: C:\Program Files\EqualizerAPO\config\HeSuVi).
-2. Open HeSuVi and the rooms will be listed under the `Common HRIRs` section as per the screenshot below.
-3. If using one of the equaliser presets included in HeSuVi, it is recommended to also use the provided `Room_Target_Inverse` filter as the room target curve applied to the BRIRs may result in an excessive low frequency boost when paired with other headphone EQ methods. Add a new `convolution` command to your `config.txt` file, then navigate to the `Additional_Filters` folder and select the `Room_Target_Inverse.wav` filter.
+The BRIRs and Graphic EQ filters in this dataset can also be used with [HeSuVi](https://sourceforge.net/projects/hesuvi/), a headphone surround virtualization tool for Equalizer APO. The files located in the `HeSuVi` folder are provided in the formats that HeSuVi can read. The below steps can be followed as an alternative to above Equalizer APO configuration steps.
+1. If using HeSuVi for the first time, follow the installation and usage steps outlined in the [HeSuVi Wiki](https://sourceforge.net/p/hesuvi/wiki/Help/).
+2. Navigate to the `HeSuVi` folder within the dataset and copy the `eq` and `hrir` folders into the HeSuVi installation folder (usually located at: C:\Program Files\EqualizerAPO\config\HeSuVi).
+3. Open or restart HeSuVi
+4. The BRIRs can be selected in the `Virtualisation` tab. The rooms can be found under the `Common HRIRs` section at the top of the list as per the screenshot below.
 
-![Selecting BRIRs in HeSuVi](https://github.com/ShanonPearce/ASH-Listening-Set/blob/main/Wiki-Images/HeSuVI%20Sample.png)
+![Selecting BRIRs in HeSuVi](https://github.com/ShanonPearce/ASH-Listening-Set/blob/main/Wiki-Images/HeSuVi%20Sample%20BRIRs.PNG)
+
+5. The HpCFs can be selected in the `Equalizer` tab. The HpCFs can be found under `_ASH_HpCFs` at the bottom of the list as per the screenshot below.
+
+![Selecting HpCFs in HeSuVi](https://github.com/ShanonPearce/ASH-Listening-Set/blob/main/Wiki-Images/HeSuVi%20Sample%20HpCFs.PNG)
+
+4. If using one of the equaliser presets included in HeSuVi, it is recommended to also use the provided `Room_Target_Inverse` filter as the room target curve applied to the BRIRs may result in an excessive low frequency boost when paired with other headphone EQ methods. The `eq\_ASH_Additional_Filters\Room_Target_Inverse` graphic EQ filter, along with any other additional filter, can be included as an additional filter either beforehand or afterwards under the `Addtional` tab.
+
 
 
 ## Troubleshooting
