@@ -12,9 +12,9 @@ The azimuth-specific BRIRs are located in the `BRIRs` folder and follow the nami
 
 Field  | Range | Description
 ------------- | ------------- | -------------
-Room_ID  | From R01 to R34 | Room ID number sorted by date added to the dataset. Refer to the [Room Summary page](https://github.com/ShanonPearce/ASH-Listening-Set/wiki/Room-Summary) for room names and room IDs.
-Configuration_ID | From C1 to C6 | The ID number of each source and receiver configuration within the room. Applicable to rooms that include multiple configurations relating to source positions, receiver positions, or listener types. Applicable rooms can be identified in the [Measurement Setups page](https://github.com/ShanonPearce/ASH-Listening-Set/wiki/Measurement-Setups).
-Elevation | From E-60 to E60 | Elevation angle between source and listener in degrees. Refer to the coordinate system below. Applicable to rooms that include multiple elevation angles. Applicable rooms can be identified in the [Measurement Setups page](https://github.com/ShanonPearce/ASH-Listening-Set/wiki/Measurement-Setups).
+Room_ID  | From R01 to R34 | Room ID number sorted by date added to the dataset. Refer to the [Room and Measurement Summary page](https://github.com/ShanonPearce/ASH-Listening-Set/wiki/Room-and-Measurement-Summary) for room names and room IDs.
+Configuration_ID | From C1 to C6 | The ID number of each measurement configuration within the room. Applicable to rooms that include multiple configurations relating to source positions, receiver positions, listener types, or acoustic absorption. Applicable rooms can be identified in the [Room and Measurement Summary page](https://github.com/ShanonPearce/ASH-Listening-Set/wiki/Room-and-Measurement-Summary).
+Elevation | From E-60 to E60 | Elevation angle between source and listener in degrees. Refer to the coordinate system below. Applicable to rooms that include multiple elevation angles. Applicable rooms can be identified in the [Room and Measurement Summary page](https://github.com/ShanonPearce/ASH-Listening-Set/wiki/Room-and-Measurement-Summary).
 Azimuth | From A-179 to A180 | Azimuth angle between the source and listener in degrees. Refer to the coordinate system below.
 
 
