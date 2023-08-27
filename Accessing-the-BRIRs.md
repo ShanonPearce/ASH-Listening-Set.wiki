@@ -1,6 +1,6 @@
 
 
-The BRIRs in this dataset can be used to create virtual surround sound on headphones through BRIR convolution. This requires IR Convolution software that supports stereo or true stereo processing such as Equalizer APO. [Configurations for Equalizer APO](https://github.com/ShanonPearce/ASH-Listening-Set/wiki/Equalizer-APO-Configuration) are provided for each room in the dataset and for a range of common speaker configurations. The provided Equalizer APO configurations utilise sets of azimuth-specific BRIRs to simulate common speaker configurations. Custom configurations can be built by modifying existing configuration files and selecting BRIRs corresponding to the desired source azimuth angles or positions within a room. Refer to the information below to locate individual BRIRs within the dataset.
+The BRIRs in this dataset can be used to create virtual surround sound on headphones through BRIR convolution. This requires IR Convolution software that supports stereo or true stereo processing such as Equalizer APO. [Configurations for Equalizer APO](https://github.com/ShanonPearce/ASH-Listening-Set/wiki/Configuration-Guide) are provided for each room in the dataset and for a range of common speaker configurations. The provided Equalizer APO configurations utilise sets of azimuth-specific BRIRs to simulate common speaker configurations. Custom configurations can be built by modifying existing configuration files and selecting BRIRs corresponding to the desired source azimuth angles or positions within a room. Refer to the information below to locate individual BRIRs within the dataset.
 
 ## Azimuth-Specific BRIRs
 
@@ -38,7 +38,7 @@ A set of true stereo BRIRs are also provided for each room and source/receiver c
 
 ## HeSuVi BRIRs
 
-The `HeSuVi_BRIRs` folder contains a set of BRIRs in the format [HeSuVi](https://sourceforge.net/projects/hesuvi/) can read. Refer to the [Equalizer APO Configuration](https://github.com/ShanonPearce/ASH-Listening-Set/wiki/Equalizer-APO-Configuration#hesuvi-configuration) page for usage steps.
+The `HeSuVi_BRIRs` folder contains a set of BRIRs in the format [HeSuVi](https://sourceforge.net/projects/hesuvi/) can read. Refer to the [Equalizer APO Configuration](https://github.com/ShanonPearce/ASH-Listening-Set/wiki/Configuration-Guide) page for usage steps.
 
 The BRIRs in the `HeSuVi_BRIRs\hrir` folder are provided as 14 channel WAV files with a sampling rate of 48000Hz and a bit depth of 24 bits per sample. 
 
