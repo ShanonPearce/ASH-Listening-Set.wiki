@@ -1,3 +1,8 @@
+### Contents
+* [Equalizer Apo Configuration (Windows)](https://github.com/ShanonPearce/ASH-Listening-Set/wiki/Configuration-Guide#equalizer-apo-configuration)
+* [Hesuvi Configuration (Windows)](https://github.com/ShanonPearce/ASH-Listening-Set/wiki/Configuration-Guide#hesuvi-configuration)
+* [Pipewire and Easy Effects Configuration (Linux)](https://github.com/ShanonPearce/ASH-Listening-Set/wiki/Configuration-Guide#pipewire-and-easy-effects-configuration)
+* [Troubleshooting](https://github.com/ShanonPearce/ASH-Listening-Set/wiki/Configuration-Guide#troubleshooting)
 
 ## Equalizer APO Configuration
 
@@ -53,9 +58,106 @@ The BRIRs and Graphic EQ filters in this dataset can also be used with [HeSuVi](
 
 4. If using one of the equaliser presets included in HeSuVi, it is recommended to also use the provided `Room_Target_Inverse` filter as the room target curve applied to the BRIRs may result in an excessive low frequency boost when paired with other headphone EQ methods. The `eq\_ASH_Additional_Filters\Room_Target_Inverse` graphic EQ filter, along with any other additional filter, can be included as an additional filter either beforehand or afterwards under the `Addtional` tab.
 
+***
+## Pipewire and Easy Effects Configuration
+The BRIRs and HpCFs in this dataset can be used with [PipeWire](https://pipewire.org/) and [easy effects](https://github.com/wwmm/easyeffects) on Linux.
+
+### Installation
+1. Download and extract the Pipewire-Files and Easy-Effects-Files packages from the latest release of the ASH Listening Set.
+2. Install [EasyEffects](https://github.com/wwmm/easyeffects#installation). Packages are available for most Linux distributions. Installation via Flatpak is recommended for convenience.
+### Headphone Correction
+1. Open EasyEffects
+2. Open Preferences via dropdown menu located at the top right corner of the window.
+3. Toggle on `Launch Service at System Startup` in Preferences
+4. Toggle off `Shutdown on Window Closing` in Preferences
+5. In `Output - Effects` tab, on left pane, click `Add Effect` then `Convolver` to add a new convolver effect.
+6. In the convolver effect, click `Impulses` then `Import Impulse` and select the desired HpCF WAV file for headphone correction. Once imported, click the `load` button next to the IR name. The HpCFs are located under `HpCFs\FIRs_Stereo` in the extracted Easy-Effects-Files folder.
+7. A compatibility filter will also be required if you are using in-ear headphones with the BRIRs. Add a new convolver effect, then import and load the `Compatibility_In-Ear_Headphones` WAV file located in the `Compatibility_Filters\FIRs_Stereo` folder. 
+8. If applying headphone correction through filters not provided in the ASH Listening Set, it is recommended to also use the provided `Room_Target_Inverse` filter as the room target curve applied to the BRIRs may result in an excessive low frequency boost when paired with other headphone EQ methods. If required, add a new convolver effect, then import and load the `Room_Target_Inverse` WAV file located in the `Additional_Filters\FIRs_Stereo` folder.
+9. In the `Presets` menu located at the top left corner of the window, create a new preset and save for future loading.
+10. Click `Pipewire` tab, on left pane, click "Presets Autoloading" and add the autoload preset saved in the previous step.
+
+### Binaural Room Simulation
+1. Move the contents of the `pipewire` folder (extracted from the Pipewire-Files package) into your local pipewire configuration folder. The folder will be located under the Home/.config/pipewire directory, E.g. `/var/home/shanonpearce/.config/pipewire`. This folder will now have 2 subfolders: `filter-chain.conf.d` and `hrir`
+2. Modify the `filter-chain.conf.d/virtual-surround.conf` file to point to the desired BRIR located under the current user's Home/.config/pipewire directory. This can be done manually using find and replace in a text editor, or alternatively by using the Sed commands located in the section below which will perform a find and replace on the virtual-surround config file.
+3. Start pipewire with the filter-chain config by running the below command in the terminal. The virtual surround device will now exist as long as this is running in the background.
+
+`pipewire -c filter-chain.conf`
+
+4. In Easy Effects, go to "Output-Players" and exclude "effect_output.virtual-surround-7.1-hesuvi".
+
+### Changing BRIRs
+
+The below Sed commands can be run in the terminal to update the file references in the virtual-surround.conf file and point to a different set of BRIRs.
+After modifying the virtual-surround.conf file, the current filter-chain config will need to be terminated and a new filter-chain config will need to be started by running the below command for the changes to take effect. 
+
+`pipewire -c filter-chain.conf`
+
+|Room                                                                 |Sed Command                                                                                                                                                                                         |
+|---------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|Room Calypso, TU Berlin                                              |sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/Room_Calypso.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf                         |
+|ASH Listening Room (KU100)                                           |sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/ASH_Listening_Room_KU100.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf             |
+|ASH Listening Room (KEMAR-N)                                         |sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/ASH_Listening_Room_KEMAR-N.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf           |
+|ASH Listening Room (KEMAR-L)                                         |sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/ASH_Listening_Room_KEMAR-L.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf           |
+|ASH Listening Room (TYPE4128)                                        |sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/ASH_Listening_Room_TYPE4128.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf          |
+|Control Room 1, WDR Broadcast Studios                                |sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/Control_Room_1.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf                       |
+|Control Room 7, WDR Broadcast Studios                                |sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/Control_Room_7.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf                       |
+|Listening Room, University of Salford                                |sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/Listening_Room_Salford.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf               |
+|Audio Lab, University of Rostock (with absorbers)                    |sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/Audio_Lab_Absorbers.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf                  |
+|Office, University of Surrey                                         |sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/Office.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf                               |
+|Small Room A                                                         |sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/Small_Room_A.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf                         |
+|Small Room B                                                         |sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/Small_Room_B.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf                         |
+|Small Room C                                                         |sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/Small_Room_C.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf                         |
+|Small Room D                                                         |sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/Small_Room_D.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf                         |
+|Small Room E                                                         |sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/Small_Room_E.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf                         |
+|Small Room F                                                         |sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/Small_Room_F.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf                         |
+|Small Room G (FABIAN)                                                |sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/Small_Room_G_FABIAN.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf                  |
+|Small Room G (KU100)                                                 |sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/Small_Room_G_KU100.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf                   |
+|Small Room H                                                         |sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/Small_Room_H.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf                         |
+|Small Room I                                                         |sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/Small_Room_I.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf                         |
+|Small Room J (TYPE4128)                                              |sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/Small_Room_J_TYPE4128.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf                |
+|Small Room J (KU100)                                                 |sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/Small_Room_J_KU100.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf                   |
+|Small Room K (KEMAR-N Position 1)                                    |sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/Small_Room_K_KEMAR-N_Pos_1.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf           |
+|Small Room K (KEMAR-N Position 2)                                    |sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/Small_Room_K_KEMAR-N_Pos_2.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf           |
+|Small Room K (KEMAR-L Position 1)                                    |sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/Small_Room_K_KEMAR-L_Pos_1.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf           |
+|Small Room K (KEMAR-L Position 2)                                    |sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/Small_Room_K_KEMAR-L_Pos_2.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf           |
+|Small Room K (KU100 Position 1)                                      |sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/Small_Room_K_KU100_Pos_1.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf             |
+|Small Room K (KU100 Position 2)                                      |sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/Small_Room_K_KU100_Pos_2.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf             |
+|Coupled Rooms, RWTH Aachen University                                |sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/Coupled_Rooms.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf                        |
+|Room Spirit, TU Berlin (reduced reverberation)                       |sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/Room_Spirit_Reduced_Reverb.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf           |
+|Room Spirit, TU Berlin (more reverberation)                          |sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/Room_Spirit_More_Reverb.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf              |
+|Classroom, University of Surrey                                      |sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/Classroom.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf                            |
+|Conference Room, TU Ilmenau (Position 1)                             |sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/Conference_Room_Pos_1.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf                |
+|Conference Room, TU Ilmenau (Position 2)                             |sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/Conference_Room_Pos_2.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf                |
+|Conference Room, TU Ilmenau (Position 3)                             |sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/Conference_Room_Pos_3.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf                |
+|Rehabilitation Room, TU Ilmenau                                      |sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/Rehab_Room.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf                           |
+|Seminar Room, TU Ilmenau                                             |sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/Seminar_Room_TUI.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf                     |
+|Laboratory (Position 1)                                              |sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/Laboratory_Pos_1.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf                     |
+|Laboratory (Position 2)                                              |sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/Laboratory_Pos_2.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf                     |
+|Studio A                                                             |sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/Studio_A.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf                             |
+|Studio B                                                             |sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/Studio_B.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf                             |
+|TV Studio, TU Ilmenau (reduced reverberation)                        |sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/TV_Studio_Reduced_Reverb.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf             |
+|TV Studio, TU Ilmenau (more reverberation)                           |sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/TV_Studio_More_Reverb.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf                |
+|Room HU201, TU Ilmenau (reduced reverberation)                       |sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/Room_HU201_Reduced_Reverb.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf            |
+|Room HU201, TU Ilmenau (more reverberation)                          |sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/Room_HU201_More_Reverb.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf               |
+|Lecture Room                                                         |sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/Lecture_Room.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf                         |
+|Adream Laboratory, LAAS-CNRS Toulouse (reduced reverberation)        |sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/Adream_Lab_Reduced_Reverb.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf            |
+|Adream Laboratory, LAAS-CNRS Toulouse (more reverberation)           |sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/Adream_Lab_More_Reverb.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf               |
+|Room Auditorium 3, TU Berlin (reduced reverberation)                 |sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/Room_Auditorium_3_Reduced_Reverb.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf     |
+|Room Auditorium 3, TU Berlin (more reverberation)                    |sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/Room_Auditorium_3_More_Reverb.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf        |
+|Seminar Room, University of Surrey (reduced reverberation)           |sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/Seminar_Room_Surrey_Reduced_Reverb.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf   |
+|Seminar Room, University of Surrey (more reverberation)              |sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/Seminar_Room_Surrey_More_Reverb.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf      |
+|Small Broadcast Studio, WDR Broadcast Studios (reduced reverberation)|sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/Small_Broadcast_Studio_Reduced_Reverb.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf|
+|Small Broadcast Studio, WDR Broadcast Studios (more reverberation)   |sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/Small_Broadcast_Studio_More_Reverb.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf   |
+|Audio Lab, University of Rostock (without absorbers)                 |sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/Audio_Lab_No_Absorbers.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf               |
 
 
+
+
+***
 ## Troubleshooting
+
+### Equalizer APO
 * The BRIRs, HpCFs, compatibility filters, and additional filters are sampled at 44100Hz so the sample rate of the playback device must be set to 44100Hz. The sample rate of the device must match the sample rate of the filter. The HeSuVi BRIRs are provided in both 44100Hz and 48000Hz sampling rates.
 
 * If your audio device does not support a 7.1 surround channel configuration, a virtual audio device such as [VB-Audio Virtual Cable](https://www.vb-audio.com/Cable/index.htm) or [Voicemeeter](https://www.vb-audio.com/Voicemeeter/index.htm) can be used for audio processing in place of your regular audio playback device. Equalizer APO can be installed on the virtual audio device which can be configured for 7.1 audio, and the output of the virtual audio device can be sent to your regular audio playback device.
@@ -64,6 +166,7 @@ The BRIRs and Graphic EQ filters in this dataset can also be used with [HeSuVi](
 
 * The convolution, pre-amplification, and include commands can be placed in any order.
 
+### Clipping Prevention
 * To assist with pre-amplification, the table below lists the approximate gains that the various IRs in the dataset apply to the low frequencies, which is the region where clipping is most likely to occur.
 
 IR | Approximate gain
@@ -74,4 +177,3 @@ BRIRs (7.1 configuration with 2.0 audio stream) | +18dB
 BRIRs (7.1 configuration with 7.1 audio stream) | +31dB
 HpCFs | -6dB
 In-ear headphones compatibility filter | -4dB
-Improved Diffuse-Field EQ filter | 0dB
