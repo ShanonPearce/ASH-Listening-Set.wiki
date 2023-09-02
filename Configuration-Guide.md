@@ -72,7 +72,7 @@ The BRIRs and HpCFs in this dataset can be used with [PipeWire](https://pipewire
 4. Toggle off `Shutdown on Window Closing` in Preferences
 5. In `Output - Effects` tab, on left pane, click `Add Effect` then `Convolver` to add a new convolver effect.
 6. In the convolver effect, click `Impulses` then `Import Impulse` and select the desired HpCF WAV file for headphone correction. Once imported, click the `load` button next to the IR name. The HpCFs are located under `HpCFs\FIRs_Stereo` in the extracted Easy-Effects-Files folder.
-7. A compatibility filter will also be required if you are using in-ear headphones with the BRIRs. Add a new convolver effect, then import and load the `Compatibility_In-Ear_Headphones` WAV file located in the `Compatibility_Filters\FIRs_Stereo` folder. 
+7. If using in-ear headphones with the BRIRs, a compatibility filter will also be required. Add a new convolver effect, then import and load the `Compatibility_In-Ear_Headphones` WAV file located in the `Compatibility_Filters\FIRs_Stereo` folder. 
 8. If applying headphone correction through filters not provided in the ASH Listening Set, it is recommended to also use the provided `Room_Target_Inverse` filter as the room target curve applied to the BRIRs may result in an excessive low frequency boost when paired with other headphone EQ methods. If required, add a new convolver effect, then import and load the `Room_Target_Inverse` WAV file located in the `Additional_Filters\FIRs_Stereo` folder.
 9. In the `Presets` menu located at the top left corner of the window, create a new preset and save for future loading.
 10. Click `Pipewire` tab, on left pane, click "Presets Autoloading" and add the autoload preset saved in the previous step.
