@@ -85,6 +85,7 @@ The BRIRs and HpCFs in this dataset can be used with [PipeWire](https://pipewire
 `pipewire -c filter-chain.conf`
 
 4. In Easy Effects, go to "Output-Players" and exclude "effect_output.virtual-surround-7.1-hesuvi".
+5. Save your preset again in Easy Effects to ensure the virtual surround device remains excluded.
 
 ### Changing BRIRs
 
