@@ -78,7 +78,7 @@ The BRIRs and HpCFs in this dataset can be used with [PipeWire](https://pipewire
 10. Click `Pipewire` tab, on left pane, click "Presets Autoloading" and add the autoload preset saved in the previous step.
 
 ### Binaural Room Simulation
-1. Move the contents of the `pipewire` folder (extracted from the Pipewire-Files package) into your local pipewire configuration folder. The folder will be located under the Home/.config/pipewire directory, E.g. `/var/home/shanonpearce/.config/pipewire`. This folder will now have 2 subfolders: `filter-chain.conf.d` and `hrir`
+1. Move the contents of the `pipewire` folder (extracted from the Pipewire-Files package) into your local pipewire configuration folder. The configuration folder will be located under the Home/.config/pipewire directory, E.g. `/var/home/shanonpearce/.config/pipewire`. This folder will now have 2 subfolders: `filter-chain.conf.d` and `hrir`
 2. Modify the `filter-chain.conf.d/virtual-surround.conf` file to point to the desired BRIR located under the current user's Home/.config/pipewire directory. This can be done manually using find and replace in a text editor, or alternatively by using the Sed commands located in the section below which will perform a find and replace on the virtual-surround config file.
 3. Start pipewire with the filter-chain config by running the below command in the terminal. The virtual surround device will now exist as long as this is running in the background.
 
