@@ -125,7 +125,7 @@ After modifying the virtual-surround.conf file, the current filter-chain config 
 |Small Room K (KU100 Position 1)                                      |sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/Small_Room_K_KU100_Pos_1.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf             |
 |Small Room K (KU100 Position 2)                                      |sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/Small_Room_K_KU100_Pos_2.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf             |
 |Coupled Rooms, RWTH Aachen University                                |sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/Coupled_Rooms.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf                        |
-|Room Spirit, TU Berlin (reduced reverberation)                       |sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/Room_Spirit_Reduced_Reverb.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf           |
+|Room Spirit, TU Berlin (less reverberation)                       |sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/Room_Spirit_Less_Reverb.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf           |
 |Room Spirit, TU Berlin (more reverberation)                          |sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/Room_Spirit_More_Reverb.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf              |
 |Classroom, University of Surrey                                      |sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/Classroom.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf                            |
 |Conference Room, TU Ilmenau (Position 1)                             |sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/Conference_Room_Pos_1.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf                |
@@ -137,18 +137,18 @@ After modifying the virtual-surround.conf file, the current filter-chain config 
 |Laboratory (Position 2)                                              |sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/Laboratory_Pos_2.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf                     |
 |Studio A                                                             |sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/Studio_A.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf                             |
 |Studio B                                                             |sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/Studio_B.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf                             |
-|TV Studio, TU Ilmenau (reduced reverberation)                        |sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/TV_Studio_Reduced_Reverb.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf             |
+|TV Studio, TU Ilmenau (less reverberation)                        |sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/TV_Studio_Less_Reverb.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf             |
 |TV Studio, TU Ilmenau (more reverberation)                           |sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/TV_Studio_More_Reverb.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf                |
-|Room HU201, TU Ilmenau (reduced reverberation)                       |sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/Room_HU201_Reduced_Reverb.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf            |
+|Room HU201, TU Ilmenau (less reverberation)                       |sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/Room_HU201_Less_Reverb.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf            |
 |Room HU201, TU Ilmenau (more reverberation)                          |sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/Room_HU201_More_Reverb.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf               |
 |Lecture Room                                                         |sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/Lecture_Room.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf                         |
-|Adream Laboratory, LAAS-CNRS Toulouse (reduced reverberation)        |sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/Adream_Lab_Reduced_Reverb.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf            |
+|Adream Laboratory, LAAS-CNRS Toulouse (less reverberation)        |sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/Adream_Lab_Less_Reverb.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf            |
 |Adream Laboratory, LAAS-CNRS Toulouse (more reverberation)           |sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/Adream_Lab_More_Reverb.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf               |
-|Room Auditorium 3, TU Berlin (reduced reverberation)                 |sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/Room_Auditorium_3_Reduced_Reverb.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf     |
+|Room Auditorium 3, TU Berlin (less reverberation)                 |sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/Room_Auditorium_3_Less_Reverb.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf     |
 |Room Auditorium 3, TU Berlin (more reverberation)                    |sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/Room_Auditorium_3_More_Reverb.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf        |
-|Seminar Room, University of Surrey (reduced reverberation)           |sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/Seminar_Room_Surrey_Reduced_Reverb.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf   |
+|Seminar Room, University of Surrey (less reverberation)           |sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/Seminar_Room_Surrey_Less_Reverb.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf   |
 |Seminar Room, University of Surrey (more reverberation)              |sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/Seminar_Room_Surrey_More_Reverb.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf      |
-|Small Broadcast Studio, WDR Broadcast Studios (reduced reverberation)|sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/Small_Broadcast_Studio_Reduced_Reverb.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf|
+|Small Broadcast Studio, WDR Broadcast Studios (less reverberation)|sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/Small_Broadcast_Studio_Less_Reverb.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf|
 |Small Broadcast Studio, WDR Broadcast Studios (more reverberation)   |sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/Small_Broadcast_Studio_More_Reverb.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf   |
 |Audio Lab, University of Rostock (without absorbers)                 |sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/Audio_Lab_No_Absorbers.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf               |
 |Studio C (KU100)                 |sed -i "s#config = { filename = .*wav#config = { filename = "${HOME}/.config/pipewire/hrir/Studio_C_KU100.wav#g" ~/.config/pipewire/filter-chain.conf.d/virtual-surround.conf               |
@@ -175,9 +175,9 @@ After modifying the virtual-surround.conf file, the current filter-chain config 
 
 IR | Approximate gain
 ------------- | -------------
-BRIRs (2.0 configuration) | +18dB
-BRIRs (5.1 configuration) | +27dB
-BRIRs (7.1 configuration with 2.0 audio stream) | +18dB
-BRIRs (7.1 configuration with 7.1 audio stream) | +31dB
+BRIRs (2.0 configuration) | +15dB
+BRIRs (5.1 configuration) | +24dB
+BRIRs (7.1 configuration with 2.0 audio stream) | +15dB
+BRIRs (7.1 configuration with 7.1 audio stream) | +28dB
 HpCFs | -6dB
 In-ear headphones compatibility filter | -4dB
