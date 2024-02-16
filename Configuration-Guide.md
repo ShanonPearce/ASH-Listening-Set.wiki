@@ -30,8 +30,8 @@ As an alternative to IR convolution, the provided graphic EQ filters can be used
 * Add a new `Include` control to your `config.txt` file, then navigate to the `E-APO_Configs` folder and select a BRIR convolution configuration file for binaural room simulation. A set of BRIR convolution configuration files are included in the dataset for each [room](https://github.com/ShanonPearce/ASH-Listening-Set/wiki/Room-and-Measurement-Summary) and for a range of common speaker configurations.
 
 
-![Sample config.txt in the configuration editor](https://github.com/ShanonPearce/ASH-Listening-Set/blob/main/Wiki-Images/E-APO%20Sample.PNG)
-Sample config.txt in the configuration editor
+![Example config.txt in the configuration editor](https://github.com/ShanonPearce/ASH-Listening-Set/blob/main/Wiki-Images/E-APO%20Sample.PNG)
+Example config.txt in the configuration editor
 
 ***
 ## HeSuVi Configuration
