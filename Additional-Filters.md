@@ -1,8 +1,8 @@
 The `Additional_Filters` folder contains a number of optional filters that can be used alongside the provided HpCFs and BRIRs to further optimise and improve listening experiences. In Equalizer APO this can be achieved by adding an additional 'convolution' command in the configuration editor and selecting the desired filter from the `Additional_Filters\FIRs` folder. A set of equivalent Graphic EQ files are also provided in the `Additional_Filters\Graphic_EQ` folder. A description of each filter is provided below. The filters have been categorised as headphone related, room related, or binaural audio related filters.  
 
 ## Headphone Related Filters
-### Diffuse-Field Target to ASH Around-Ear+On-Ear Target
-The filter labelled `Diffuse-Field_Target_to_ASH_Around-Ear+On-Ear_Target` is provided as an optional improvement to the diffuse-field equalisation target. This filter can be used alongside the provided HpCFs and is suitable for around-ear and on-ear headphones. 
+### Diffuse-Field Target to ASH Over-Ear+On-Ear Target
+The filter labelled `Diffuse-Field_Target_to_ASH_Over-Ear+On-Ear_Target` is provided as an optional improvement to the diffuse-field equalisation target. This filter can be used alongside the provided HpCFs and is suitable for over-ear and on-ear headphones. 
 
 ### Diffuse-Field Target to ASH In-Ear Target
 The filter labelled `Diffuse-Field_Target_to_ASH_In-Ear_Target` is provided as an optional improvement to the diffuse-field equalisation target. This filter can be used alongside the provided HpCFs and is suitable for in-ear headphones. 
