@@ -1,4 +1,4 @@
-Binaural room impulse responses (BRIRs) are measurements that capture the spectral filtering properties of the head and ears, as well as the loudspeakers and any room reverberation present. Measurements are typically made in reverberant rooms using dummy heads that are rotated above their torso to capture multiple head orientations for a number of source locations within the room, as shown in the example below. 
+Binaural room impulse responses (BRIRs) are measurements that capture the spectral filtering properties of the head and ears, as well as the loudspeakers and any room reverberation present. Measurements are typically made in reverberant rooms using dummy heads that are rotated above their torso to capture multiple head orientations for a number of source locations within the room, as shown in Fig. 1 below. 
 
 ![Listening Room, University of Salford](https://github.com/ShanonPearce/ASH-IR-Dataset/blob/master/Images/Rooms/Listening_Room_University_of_Salford.jpg)
 
@@ -18,8 +18,8 @@ A key feature of this dataset is the high quality binaural simulations provided 
 #### Frequency Response Compensation
 * Spectral colouration introduced by the loudspeakers, microphones, and dummy heads during binaural measurement were compensated. The dummy heads were equalised to a flat diffuse-field frequency response to provide compatibility with diffuse-field equalised headphones. 
 
-* Spectral colouration introduced by the pinna during binaural reproduction on headphones was compensated. The types of headphones used for binaural reproduction were taken into consideration to ensure compatibility with different headphone types. Circumaural (over-ear), supra-aural (on-ear), and in-ear headphones were all considered. As circumaural and supra-aural headphones were expected to be used more frequently for binaural reproduction, the BRIRs were equalised for circumaural and supra-aural headphones. A separate equalisation filter is required to provide compatibility with in-ear headphones due to differences in pinna interaction. The required filter can be found in the `Compatibility_Filters` folder.
-* Room correction was applied to compensate for frequency response problems caused by the room's acoustics. The rooms were equalised to a smooth room target curve resulting in a downward slope of approximately 8dB from 20Hz-20kHz. 
+* Spectral colouration introduced by the pinna during binaural reproduction on headphones was compensated. The types of headphones used for binaural reproduction were taken into consideration to ensure compatibility with different headphone types. Over-ear (circumaural), on-ear (supra-aural), and in-ear headphones were all considered. As over-ear and on-ear headphones were expected to be used more frequently for binaural reproduction, the BRIRs were equalised for compatibility with over-ear and on-ear headphones. An approximation of the typical acoustic interactions between headphones and the pinna is shown in Fig. 2 below. A separate equalisation filter is required to provide compatibility with in-ear headphones due to differences in pinna interaction. The required filter can be found in the `Compatibility_Filters` folder.
+* Room correction was applied to compensate for frequency response problems caused by the room's acoustics. The rooms were equalised to a smooth room target curve resulting in a downward slope of approximately 8dB from 20Hz-20kHz. The applied room target curve is shown in Fig. 3 below. 
 #### Low Frequency Extension
 * Due to the limited frequency ranges of the source BRIRs, subwoofer room impulse responses (RIRs) from the SUBRIR database [2] were combined with sets of BRIRs to create generalised low frequency BRIRs which were integrated back into the BRIRs to extend the frequency ranges and allow for high quality reproduction of low frequencies within the rooms. 
 
@@ -29,6 +29,15 @@ A key feature of this dataset is the high quality binaural simulations provided 
 
 
 In addition to the improved BRIRs, Headphone Correction Filters (HpCFs) are provided for a wide range of headphones. The filters can be used to equalise the listener’s headphones to the diffuse-field target response. Refer to the [HpCF page](https://github.com/ShanonPearce/ASH-Listening-Set/wiki/Headphone-Correction-Filters) for more information.
+
+![Approximate Headphone Pinna Interaction Curve](https://github.com/ShanonPearce/ASH-Listening-Set/blob/main/Wiki-Images/Approx%20HP%20Pinna%20Interaction%20Curve.png)
+
+Figure 2: Approximate headphone pinna interaction curve for over-ear and on-ear headphones
+
+
+![ASH Room Target Curve](https://github.com/ShanonPearce/ASH-Listening-Set/blob/main/Wiki-Images/ASH%20Room%20Target%20Curve.png)
+
+Figure 3: Room target curve applied to the BRIRs
 
 ## References
 [1] F. Melchior, D. Marston, C. Pike, D. Satongar and Y. Lam, “The Salford BBC Spatially-sampled Binaural Room Impulse Response dataset“. University of Salford, 26 Feb 2014.
